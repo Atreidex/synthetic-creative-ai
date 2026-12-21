@@ -1,0 +1,6 @@
+# Output of the optional brand generator (see assets/branding/README.md).
+/assets/branding/source/assets/
+
+# OS clutter
+.DS_Store
+Thumbs.db
