@@ -27,7 +27,7 @@ The ledger keeps these separate: `verification_status` describes the inspection 
 
 ## Ledger schema
 
-`research/candidates.jsonl` holds one JSON object per line with these keys, in this order: `id`, `name`, `canonical_url`, `author`, `category`, `technologies`, `description`, `ai_relationship`, `model_attribution`, `attribution_evidence`, `attribution_level`, `source_available`, `license`, `archived`, `demo_url`, `prompt_url`, `workflow_url`, `original_post_url`, `discovered_via`, `verification_status`, `reproduction_status`, `editorial_status`, `editorial_notes`, `duplicate_of`, `verified_at`.
+`research/candidates.jsonl` holds one JSON object per line with these keys, in this order: `id`, `name`, `canonical_url`, `author`, `category`, `technologies`, `description`, `ai_relationship`, `model_attribution`, `attribution_evidence`, `attribution_level`, `source_available`, `license`, `archived`, `demo_url`, `image_url`, `prompt_url`, `workflow_url`, `original_post_url`, `discovered_via`, `verification_status`, `reproduction_status`, `editorial_status`, `editorial_notes`, `duplicate_of`, `verified_at`.
 
 - `category`: `games-worlds`, `rendering-gpu`, `procedural-simulation`, `blender-3d`, `film-animation-audio`, `creative-apps`, `agent-tools`, `benchmarks`, `learning` (null for records rejected at triage).
 - `ai_relationship`: `built-with-agents`, `agent-tooling`, `partial-ai-documentation`, `benchmark`, `general-tool`.
@@ -109,8 +109,14 @@ Published entries by license, as detected by GitHub: MIT 43, Apache-2.0 11, AGPL
 `LICENSE` contains CC0 1.0 Universal, and the README's License section scopes it to the original material: the curated index, the descriptions and the research records.
 
 - **Why CC0:** the content is facts plus short original descriptions; CC0 removes every barrier to reusing the list or the ledger (for example in other datasets or tools), and it matches the primary dataset, which is also CC0.
-- **What it does not cover:** the brand assets in `assets/branding/` (all rights reserved by the project owner, stated in the README and in `assets/branding/README.md`), the third-party quotations kept as evidence in the ledger, and the linked projects. CC0 states that it does not affect trademark or patent rights (section 4(a)).
+- **What it does not cover:** the brand assets in `assets/branding/` (all rights reserved by the project owner, stated in the README and in `assets/branding/README.md`), the third-party quotations kept as evidence in the ledger, the project images linked from the README, and the linked projects. CC0 states that it does not affect trademark or patent rights (section 4(a)).
 - **Implications:** anyone may copy, adapt and redistribute the original material, commercially and without attribution; the dedication cannot be withdrawn once published. If attribution should be required, CC-BY-4.0 is the alternative.
+
+## Images
+
+- Reviewed on 2026-12-21. For each published project with a declared license, candidate images were taken from what its author published: images in the project README, the repository's custom social preview, or the `og:image` of its project page. One image per project was chosen by eye; the 9 published projects without a declared license get none.
+- 48 of the 75 entries show an image (8 of the 10 featured projects). The other 27: 9 have no declared license, 11 publish no suitable image, 2 offer only files over about 8 MB, 4 offer only images whose file path names an AI model or vendor, and 1 sits in a section with fewer than three images, where no gallery is shown.
+- Images are linked, never copied into this repository. Repository files are pinned to a commit; social previews, uploaded attachments and project-page images use the author's URL and can change. The ledger records each one in `image_url`.
 
 ## Attribution
 

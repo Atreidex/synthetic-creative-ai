@@ -32,6 +32,7 @@ The index is model-agnostic. Its first research round drew heavily on the commun
 - *Per the repository history* or *per the repository docs* means the claim comes from commit metadata or project documentation rather than a statement in the README.
 - *Unofficial fan work* marks a project set in someone else's fictional world. Such projects are listed only when they use their own code and assets or follow the rights holder's published fan-work guidelines.
 - Each project appears once. Featured projects are not repeated in their category.
+- Images come from what each author published (their README, social preview or project page) and are linked from the author's own repository or site, pinned to a commit where possible. They are shown only for projects with a declared license; projects without a suitable image appear in the list alone.
 
 ## Contents
 
@@ -48,43 +49,100 @@ The index is model-agnostic. Its first research round drew heavily on the commun
 
 [Inclusion criteria](#inclusion-criteria) · [Contributing](#contributing) · [Acknowledgments & sources](#acknowledgments--sources) · [License](#license)
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 01 — Featured projects
 
 Technical depth, unusually transparent artifacts (source, prompts, process records or method) and a declared license.
 
-- **[Asia One](https://github.com/w1379/Asia-One)** — A Blender Python pipeline that builds the 45 km rotating cylinder city from the *Three-Body* novels in eleven stages, with checksummed asset manifests, proof renders and film edits. Both full prompts, the agent instructions, a process guide and a record of which checks were actually run are published.<br>
-  `Blender Python` `Cycles` `Procedural modeling` · MIT · [Gallery](https://w1379.com/asia-one/) · [Prompts](https://github.com/w1379/Asia-One/blob/HEAD/PROMPTS.md) · [Process](https://github.com/w1379/Asia-One/blob/HEAD/docs/process.md) · [Film](https://www.bilibili.com/video/BV1vVst6eELd/) · Unofficial fan work. Built with GPT-6.2 Astra in Codex, per the author
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/w1379/Asia-One"><img src="https://raw.githubusercontent.com/w1379/Asia-One/a57373969d69eb91cf3a302ea41fa5e070b5eb2b/docs/gallery/luyin-city-opening.webp" width="100%" alt="Image from Asia One" /></a><br>
+<b><a href="https://github.com/w1379/Asia-One">Asia One</a></b><br>
+A Blender Python pipeline that builds the 45 km rotating cylinder city from the <i>Three-Body</i> novels in eleven stages, with checksummed asset manifests, proof renders and film edits. Both full prompts, the agent instructions, a process guide and a record of which checks were actually run are published.<br>
+<sub><code>Blender Python</code> <code>Cycles</code> <code>Procedural modeling</code> · MIT · <a href="https://w1379.com/asia-one/">Gallery</a> · <a href="https://github.com/w1379/Asia-One/blob/HEAD/PROMPTS.md">Prompts</a> · <a href="https://github.com/w1379/Asia-One/blob/HEAD/docs/process.md">Process</a> · <a href="https://www.bilibili.com/video/BV1vVst6eELd/">Film</a> · Unofficial fan work. Built with GPT-6.2 Astra in Codex, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Noniv/atlantis"><img src="https://raw.githubusercontent.com/Noniv/atlantis/db852e84a0f47e7c211d5cd906d8e7288e245aad/.github/screenshots/canal.jpg" width="100%" alt="Image from Atlantis" /></a><br>
+<b><a href="https://github.com/Noniv/atlantis">Atlantis</a></b><br>
+A procedural city you can fly through, rendered in WebGPU with GPU-culled instancing, cascaded shadows, deferred lighting, canal reflections and temporal anti-aliasing, with synthesized music. The starting prompt, the art bible, the concept images and the self-review method (an isolated critic subagent plus scripted GPU timing) are published beside readable source.<br>
+<sub><code>WebGPU</code> <code>WGSL</code> <code>Procedural city</code> · MIT · <a href="https://noniv.github.io/atlantis/">Demo</a> · <a href="https://github.com/Noniv/atlantis/blob/HEAD/prompt.txt">Prompt</a> · <a href="https://github.com/Noniv/atlantis/blob/HEAD/artstyle.md">Art bible</a> · Built with Claude Code (Fable 5.2), per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/wustep/instruments"><img src="https://raw.githubusercontent.com/wustep/instruments/82bcd436de63296539bf1965980b96e50066182d/apps/web/public/og/instruments-grand.jpg" width="100%" alt="Image from Instruments" /></a><br>
+<b><a href="https://github.com/wustep/instruments">Instruments</a></b><br>
+Sixteen physically modeled acoustic instruments (waveguide strings, bowed friction, reed and lip valves, struck membranes) synthesized in AudioWorklets without samples, calibrated against reference recordings and playable from MIDI. The calibration method, the research notes and the enforced agent rules are documented, and the README states which model wrote the code and which composed each piece.<br>
+<sub><code>Web Audio</code> <code>AudioWorklet</code> <code>Physical modeling</code> · MIT · <a href="https://instruments-wustep.vercel.app">Play</a> · <a href="https://github.com/wustep/instruments/blob/main/AGENTS.md">Agent rules</a> · Code by Claude Opus 5.5 and Fable 5.2 in Claude Code, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/anteloc/ldraw-nova"><img src="https://raw.githubusercontent.com/anteloc/ldraw-nova/379be7a4c7b0954a4bc87ac8690ba92dd770630e/img/ldraw-nova-yt-thumb.jpg" width="100%" alt="Image from ldraw-nova" /></a><br>
+<b><a href="https://github.com/anteloc/ldraw-nova">ldraw-nova</a></b><br>
+A toolkit that lets coding agents design LDraw brick models: JSON build plans, part search, collision checks, headless renders and MuJoCo stability tests that point to the failing lines of a model. It ships the build prompt, a reference atlas and a scored benchmark with briefs, rubric and scorer.<br>
+<sub><code>LDraw</code> <code>MuJoCo</code> <code>Agent tooling</code> · AGPL-3.0 · <a href="https://youtu.be/YDjjxGqWpgU">Demo video</a> · <a href="https://github.com/anteloc/ldraw-nova/blob/HEAD/prompts/ldraw-generative-tooling.md">Build prompt</a> · <a href="https://github.com/anteloc/ldraw-nova/blob/HEAD/instructions.md">Agent instructions</a> · Built with GPT-6 Astra and Claude Opus 5.5, per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/HarleyCoops/Math-To-Manim"><img src="https://repository-images.githubusercontent.com/919420364/c4b4ea57-057c-44d0-b0a0-c3949c88b21b" width="100%" alt="Image from Math-To-Manim" /></a><br>
+<b><a href="https://github.com/HarleyCoops/Math-To-Manim">Math-To-Manim</a></b><br>
+Agent harnesses that turn mathematical results, preprints and Lean statements into Manim and Blender films, plus a reinforcement-learning environment that scores open models on their actual renders. Each film has a run record that lists its known defects, and the production prompts, source and reward rubric are published.<br>
+<sub><code>Manim</code> <code>Blender</code> <code>Lean</code> · MIT · <a href="https://harleycoops.github.io/Math-To-Manim/">Gallery</a> · <a href="https://github.com/HarleyCoops/Math-To-Manim/blob/main/papers/transcendence-382/prompt_mythos.txt">Example prompt</a> · <a href="https://github.com/HarleyCoops/Math-To-Manim/blob/main/docs/MYTHOS_PIPELINE.md">Pipeline</a> · Harnesses for Claude, Gemini and GPT models, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/terrapapagalli1516/quake-srp"><img src="https://raw.githubusercontent.com/terrapapagalli1516/quake-srp/7afeca8b4e2cebdcc99a8d0fc85ce96f86cb08f9/screenshots/2026-e1m1.png" width="100%" alt="Image from Quake-SRP" /></a><br>
+<b><a href="https://github.com/terrapapagalli1516/quake-srp">Quake-SRP</a></b><br>
+WinQuake ported to Rust from the original C source, using only the standard library and no <code>unsafe</code> code: software renderer, QuakeC virtual machine, physics and sound mixer. Agent branches merged only after pixel, audio and demo-playback comparisons against a headless build of id Software's C code, and the remaining divergences are listed.<br>
+<sub><code>Rust</code> <code>Software rendering</code> <code>Differential testing</code> · GPL-2.0 · <a href="https://quake-srp.pages.dev">Play</a> · <a href="https://github.com/terrapapagalli1516/quake-srp/blob/main/STATUS.md">Status</a> · <a href="https://news.ycombinator.com/item?id=50016312">Discussion</a> · Built with Claude Code, per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/gokayfem/shader-skills"><img src="https://github.com/gokayfem/shader-skills/releases/download/showcase-previews-v1/example-sdf-2d-poster.webp" width="100%" alt="Image from Shader Skills" /></a><br>
+<b><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></b><br>
+An agent skill for procedural GLSL: a GPU-tested function library (signed distance fields, noise and its derivatives), a transitive include bundler and a lint-and-compile checker. Shaders compile under glslang and ANGLE, frame timings come with a reproduction method, and with-and-without-skill evaluations and reusable task prompts are published.<br>
+<sub><code>GLSL</code> <code>WebGL2</code> <code>Agent Skills</code> · MIT · <a href="https://github.com/gokayfem/shader-skills/tree/main/prompts">Task prompts</a> · <a href="https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md">Skill</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/witnesstodark/broken-sky"><img src="https://raw.githubusercontent.com/witnesstodark/broken-sky/6d76844bbeaf478773c5150b855a810da20c7813/docs/media/readme/road.webp" width="100%" alt="Image from World of Oldcraft: The Broken Sky" /></a><br>
+<b><a href="https://github.com/witnesstodark/broken-sky">World of Oldcraft: The Broken Sky</a></b><br>
+A small online RPG in Unreal Engine 5.9, with 37 quests, six races, a dedicated multiplayer server and simulated adventurers, built by coding agents working mostly alone and reviewed through play. The repository publishes the original brief, a build-by-build history and the token budget behind each phase.<br>
+<sub><code>Unreal Engine</code> <code>C++</code> <code>Multiplayer</code> · MIT (code), CC BY 4.0 (art) · <a href="https://witnesstodark.itch.io/the-broken-sky">Play</a> · <a href="https://github.com/witnesstodark/broken-sky/blob/HEAD/wiki/pages/brief.html">Brief</a> · <a href="https://github.com/witnesstodark/broken-sky/blob/HEAD/docs/HISTORY.md">History</a> · <a href="https://youtu.be/q_KPwp2OXBM">Video</a> · Built with Claude Fable 5.2 and Opus 5.5, reviewed by GPT-6.2 Astra, per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/simonw/battledrones">Battle Drones</a></b><br>
+A mobile real-time strategy game on a deterministic TypeScript simulation, with lockstep online play, an experimental audio-modem multiplayer mode, replays and a harness in which language models command armies under fog of war. The prompt of every agent session is published and tied to its commits, next to a write-up of how the game was built.<br>
+<sub><code>TypeScript</code> <code>Deterministic simulation</code> <code>Multiplayer</code> · Apache-2.0 · <a href="https://simonw.github.io/battledrones/">Play</a> · <a href="https://github.com/simonw/battledrones/blob/main/web-session-prompts.md">Session prompts</a> · <a href="https://github.com/simonw/battledrones/blob/main/AGENT-BATTLES.md">Model battles</a> · <a href="https://simonwillison.net/2026/Oct/20/battledrones/">Write-up</a> · Built with Claude Code for web, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/davisbuilds/oneshots">oneshots</a></b><br>
+An archive of single-brief agent runs (Blender films, a path tracer, a gate-level CPU, an orrery, games). Runs keep the verbatim brief, the agent's own progress log, numbered snapshots, the model used and reproduction steps; runs since the format was introduced also count human interventions, and CI validators enforce it.<br>
+<sub><code>Agent runs</code> <code>Provenance</code> <code>WebGL</code> · MIT · <a href="https://github.com/davisbuilds/oneshots/releases">Builds</a> · <a href="https://github.com/davisbuilds/oneshots/tree/main/runs">Runs and briefs</a> · <a href="https://github.com/davisbuilds/oneshots/blob/main/RUNS.md">Run format</a> · Model recorded per run</sub>
+</td>
+</tr>
+</table>
 
-- **[Atlantis](https://github.com/Noniv/atlantis)** — A procedural city you can fly through, rendered in WebGPU with GPU-culled instancing, cascaded shadows, deferred lighting, canal reflections and temporal anti-aliasing, with synthesized music. The starting prompt, the art bible, the concept images and the self-review method (an isolated critic subagent plus scripted GPU timing) are published beside readable source.<br>
-  `WebGPU` `WGSL` `Procedural city` · MIT · [Demo](https://noniv.github.io/atlantis/) · [Prompt](https://github.com/Noniv/atlantis/blob/HEAD/prompt.txt) · [Art bible](https://github.com/Noniv/atlantis/blob/HEAD/artstyle.md) · Built with Claude Code (Fable 5.2), per the author
 
-- **[Battle Drones](https://github.com/simonw/battledrones)** — A mobile real-time strategy game on a deterministic TypeScript simulation, with lockstep online play, an experimental audio-modem multiplayer mode, replays and a harness in which language models command armies under fog of war. The prompt of every agent session is published and tied to its commits, next to a write-up of how the game was built.<br>
-  `TypeScript` `Deterministic simulation` `Multiplayer` · Apache-2.0 · [Play](https://simonw.github.io/battledrones/) · [Session prompts](https://github.com/simonw/battledrones/blob/main/web-session-prompts.md) · [Model battles](https://github.com/simonw/battledrones/blob/main/AGENT-BATTLES.md) · [Write-up](https://simonwillison.net/2026/Oct/20/battledrones/) · Built with Claude Code for web, per the author
-
-- **[Instruments](https://github.com/wustep/instruments)** — Sixteen physically modeled acoustic instruments (waveguide strings, bowed friction, reed and lip valves, struck membranes) synthesized in AudioWorklets without samples, calibrated against reference recordings and playable from MIDI. The calibration method, the research notes and the enforced agent rules are documented, and the README states which model wrote the code and which composed each piece.<br>
-  `Web Audio` `AudioWorklet` `Physical modeling` · MIT · [Play](https://instruments-wustep.vercel.app) · [Agent rules](https://github.com/wustep/instruments/blob/main/AGENTS.md) · Code by Claude Opus 5.5 and Fable 5.2 in Claude Code, per the author
-
-- **[ldraw-nova](https://github.com/anteloc/ldraw-nova)** — A toolkit that lets coding agents design LDraw brick models: JSON build plans, part search, collision checks, headless renders and MuJoCo stability tests that point to the failing lines of a model. It ships the build prompt, a reference atlas and a scored benchmark with briefs, rubric and scorer.<br>
-  `LDraw` `MuJoCo` `Agent tooling` · AGPL-3.0 · [Demo video](https://youtu.be/YDjjxGqWpgU) · [Build prompt](https://github.com/anteloc/ldraw-nova/blob/HEAD/prompts/ldraw-generative-tooling.md) · [Agent instructions](https://github.com/anteloc/ldraw-nova/blob/HEAD/instructions.md) · Built with GPT-6 Astra and Claude Opus 5.5, per the author
-
-- **[Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)** — Agent harnesses that turn mathematical results, preprints and Lean statements into Manim and Blender films, plus a reinforcement-learning environment that scores open models on their actual renders. Each film has a run record that lists its known defects, and the production prompts, source and reward rubric are published.<br>
-  `Manim` `Blender` `Lean` · MIT · [Gallery](https://harleycoops.github.io/Math-To-Manim/) · [Example prompt](https://github.com/HarleyCoops/Math-To-Manim/blob/main/papers/transcendence-382/prompt_mythos.txt) · [Pipeline](https://github.com/HarleyCoops/Math-To-Manim/blob/main/docs/MYTHOS_PIPELINE.md) · Harnesses for Claude, Gemini and GPT models, per the author
-
-- **[oneshots](https://github.com/davisbuilds/oneshots)** — An archive of single-brief agent runs (Blender films, a path tracer, a gate-level CPU, an orrery, games). Runs keep the verbatim brief, the agent's own progress log, numbered snapshots, the model used and reproduction steps; runs since the format was introduced also count human interventions, and CI validators enforce it.<br>
-  `Agent runs` `Provenance` `WebGL` · MIT · [Builds](https://github.com/davisbuilds/oneshots/releases) · [Runs and briefs](https://github.com/davisbuilds/oneshots/tree/main/runs) · [Run format](https://github.com/davisbuilds/oneshots/blob/main/RUNS.md) · Model recorded per run
-
-- **[Quake-SRP](https://github.com/terrapapagalli1516/quake-srp)** — WinQuake ported to Rust from the original C source, using only the standard library and no `unsafe` code: software renderer, QuakeC virtual machine, physics and sound mixer. Agent branches merged only after pixel, audio and demo-playback comparisons against a headless build of id Software's C code, and the remaining divergences are listed.<br>
-  `Rust` `Software rendering` `Differential testing` · GPL-2.0 · [Play](https://quake-srp.pages.dev) · [Status](https://github.com/terrapapagalli1516/quake-srp/blob/main/STATUS.md) · [Discussion](https://news.ycombinator.com/item?id=50016312) · Built with Claude Code, per the author
-
-- **[Shader Skills](https://github.com/gokayfem/shader-skills)** — An agent skill for procedural GLSL: a GPU-tested function library (signed distance fields, noise and its derivatives), a transitive include bundler and a lint-and-compile checker. Shaders compile under glslang and ANGLE, frame timings come with a reproduction method, and with-and-without-skill evaluations and reusable task prompts are published.<br>
-  `GLSL` `WebGL2` `Agent Skills` · MIT · [Task prompts](https://github.com/gokayfem/shader-skills/tree/main/prompts) · [Skill](https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md)
-
-- **[World of Oldcraft: The Broken Sky](https://github.com/witnesstodark/broken-sky)** — A small online RPG in Unreal Engine 5.9, with 37 quests, six races, a dedicated multiplayer server and simulated adventurers, built by coding agents working mostly alone and reviewed through play. The repository publishes the original brief, a build-by-build history and the token budget behind each phase.<br>
-  `Unreal Engine` `C++` `Multiplayer` · MIT (code), CC BY 4.0 (art) · [Play](https://witnesstodark.itch.io/the-broken-sky) · [Brief](https://github.com/witnesstodark/broken-sky/blob/HEAD/wiki/pages/brief.html) · [History](https://github.com/witnesstodark/broken-sky/blob/HEAD/docs/HISTORY.md) · [Video](https://youtu.be/q_KPwp2OXBM) · Built with Claude Fable 5.2 and Opus 5.5, reviewed by GPT-6.2 Astra, per the author
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
 ## 02 — Games & interactive worlds
 
 Playable games and explorable worlds with published source and a documented process.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/jason-c-dev/backroad-rally"><img src="https://raw.githubusercontent.com/jason-c-dev/backroad-rally/e5542f96b9a9a2912fdaa160396054e81f022f23/docs/images/slide-sunset.jpg" width="100%" alt="Image from Backroad Rally" /></a><br><sub><b>Backroad Rally</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/derek-wangpch/OpenCityMaker"><img src="https://raw.githubusercontent.com/derek-wangpch/OpenCityMaker/dc78e7fe87809470bfe13f95cee6c90b195cd2dd/docs/images/citymaker-game.png" width="100%" alt="Image from CityMaker" /></a><br><sub><b>CityMaker</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/breineng/how-to-suck"><img src="https://img.itch.zone/aW1nLzI5ODk0MzA3LnBuZw==/original/R8ScKX.png" width="100%" alt="Image from How To Suck" /></a><br><sub><b>How To Suck</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/LeeHongji/last-light-arcade"><img src="https://raw.githubusercontent.com/LeeHongji/last-light-arcade/2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d/docs/media/knee-down-mesa.png" width="100%" alt="Image from Last Light Arcade" /></a><br><sub><b>Last Light Arcade</b></sub></td>
+</tr>
+</table>
 
 - **[Backroad Rally](https://github.com/jason-c-dev/backroad-rally)** — Top-down diorama rally game that an agent first built in Unreal Engine 5, then ported to Three.js and Rapier, with weather-dependent grip, ghost runs and handling regression tests.<br>
   `Three.js` `Rapier` `Unreal Engine` · MIT · [Play](https://jason-c-dev.github.io/backroad-rally/) · [Making-of](https://github.com/jason-c-dev/backroad-rally/blob/HEAD/docs/making-of/README.md) · Built with Claude Opus 5.5 in Claude Code, per the author
@@ -110,9 +168,24 @@ Playable games and explorable worlds with published source and a documented proc
 - **[The County](https://github.com/TheMizeGuy/fable-5.2-potatobench)** — Potato-farming strategy game built end to end by one agent from a one-line brief: deterministic simulation, Three.js terrain, synthesized audio, balance-testing bots and browser tests.<br>
   `TypeScript` `Three.js` `Deterministic simulation` · MIT · [Play](https://themizeguy.github.io/fable-5.2-potatobench/) · [Design](https://github.com/TheMizeGuy/fable-5.2-potatobench/blob/main/docs/DESIGN.md) · Built with Claude Fable 5.2 in Claude Code, per the author
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 03 — Rendering, shaders & GPU engineering
 
 Renderers, engines and shader collections written with or for coding agents.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/gokayfem/glsl-studies"><img src="https://github.com/gokayfem/glsl-studies/releases/download/readme-previews-v1/mechanical-02.webp" width="100%" alt="Image from GLSL Studies" /></a><br><sub><b>GLSL Studies</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/jakildev/IrredenEngine"><img src="https://raw.githubusercontent.com/jakildev/IrredenEngine/c0457ccf5739ce1eca6732bed5424e8699e01bb1/docs/images/irriden_engine_baner.png" width="100%" alt="Image from Irreden Engine" /></a><br><sub><b>Irreden Engine</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/meshy-dev/ThreeRT"><img src="https://raw.githubusercontent.com/meshy-dev/ThreeRT/055fd112000c23a1e5ea59f52f7a0dcab470ff7f/site/media/bistro/hero-three.webp" width="100%" alt="Image from ThreeRT" /></a><br><sub><b>ThreeRT</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/sergioffpc/umbra"><img src="https://raw.githubusercontent.com/sergioffpc/umbra/c7d1dcb4ffec02b42f5438d89711180e9767ae2e/docs/images/showcase.png" width="100%" alt="Image from Umbra" /></a><br><sub><b>Umbra</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/voyager-so/vork"><img src="https://repository-images.githubusercontent.com/1447586025/c7dc900b-e055-48b4-868b-d204b7fe09a3" width="100%" alt="Image from vork" /></a><br><sub><b>vork</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Noniv/web-ocean"><img src="https://raw.githubusercontent.com/Noniv/web-ocean/a07c7fd522ef0a897601c114f927a49d93d95520/docs/front.jpg" width="100%" alt="Image from Web Ocean" /></a><br><sub><b>Web Ocean</b></sub></td>
+</tr>
+</table>
 
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** — 653 procedural GLSL ES 3.00 studies in 44 collections (materials, fur, terrain, fluids, optics), plus the 347 Shader Skills showcases, with recorded methods and sources and glslang and WebGL validation.<br>
   `GLSL` `WebGL2` `Raymarching` · MIT · [Agent workflow](https://github.com/gokayfem/glsl-studies/blob/HEAD/AGENTS.md) · Agent workflow documented; model not named
@@ -132,9 +205,24 @@ Renderers, engines and shader collections written with or for coding agents.
 - **[Web Ocean](https://github.com/Noniv/web-ocean)** — Engine-free real-time WebGPU ocean in one 61 KB HTML file: FFT waves, foam and whitecaps, sun glitter, a physically based sunset sky with clouds, bloom and tone mapping.<br>
   `WebGPU` `WGSL` `FFT` · MIT · [Demo](https://ocean-noniv.vercel.app/) · [How it was made](https://github.com/Noniv/web-ocean#how-it-was-made) · Built with Claude Code (Opus 5.5), per the author
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 04 — Procedural generation & simulations
 
 Worlds, terrain, vegetation and physical systems generated from rules and mathematics.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Chaotic-Pendulum/Gensokyo-3D"><img src="https://raw.githubusercontent.com/Chaotic-Pendulum/Gensokyo-3D/0f4b4c13c4bd850d8136ff0e98b4234c78c7b6a1/Gallery/scenes/01.jpg" width="100%" alt="Image from Gensokyo 3D" /></a><br><sub><b>Gensokyo 3D</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/DaMacDev/ExpoRush"><img src="https://raw.githubusercontent.com/DaMacDev/ExpoRush/3c4b261f86e797e2cbb44f9825f6b389af208e0b/docs/readme-hero.jpg" width="100%" alt="Image from LAAS (ExpoRush)" /></a><br><sub><b>LAAS (ExpoRush)</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/rreusser/rreusser.github.io"><img src="https://repository-images.githubusercontent.com/1031082257/3f396e51-f7f5-4d3e-89d1-0352f2f1403e" width="100%" alt="Image from rreusser.github.io notebooks" /></a><br><sub><b>rreusser.github.io notebooks</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/greggman/sedon"><img src="https://repository-images.githubusercontent.com/1244176516/3e0f821e-1fae-4a86-9edd-3a2eca3e3adf" width="100%" alt="Image from Sedon" /></a><br><sub><b>Sedon</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/SamG-Coder/ProcThreeTree"><img src="https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/2bb8c3a6348533b3d3d4b739ebeff6338530f264/docs/images/scene-designer.webp" width="100%" alt="Image from TreeGen Studio" /></a><br><sub><b>TreeGen Studio</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/raguilar011095/planet_heightmap_generation"><img src="https://orogen.studio/preview.png" width="100%" alt="Image from World Orogen" /></a><br><sub><b>World Orogen</b></sub></td>
+</tr>
+</table>
 
 - **[Gensokyo 3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D)** — Procedurally modeled Touhou fan world: Blender Python modeling scripts, a custom C++/Direct3D 11 walkthrough engine across 33 regions, and frame-reproducible shot scripts for a Cycles short.<br>
   `C++` `Direct3D 11` `Blender Python` · MIT · [Film and builds](https://github.com/Chaotic-Pendulum/Gensokyo-3D/releases/tag/film-4k-v1.0) · Unofficial fan work. Built with GPT-6.3 Astra, per the author
@@ -154,9 +242,23 @@ Worlds, terrain, vegetation and physical systems generated from rules and mathem
 - **[World Orogen](https://github.com/raguilar011095/planet_heightmap_generation)** — Browser planet builder that derives terrain from simulated plate tectonics, then layers climate, rivers and lakes, ice ages, geology, ores and food potential using named, simplified models.<br>
   `three.js` `Plate tectonics` `Climate` · GPL-3.0 · [Demo](https://orogen.studio/) · [Agent notes](https://github.com/raguilar011095/planet_heightmap_generation/blob/main/CLAUDE.md) · Commits co-authored by Claude Opus 5.5, per the repository history
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 05 — Blender, 3D modeling & reconstruction
 
 Scripted modeling, CAD and reconstruction of real and imagined places and objects.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/yuechen-li-dev/Aetheris"><img src="https://github.com/user-attachments/assets/e1fe63d5-9ce1-4a84-8e71-6046f2a40df3" width="100%" alt="Image from Aetheris" /></a><br><sub><b>Aetheris</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/danielsobrado/Codex-and-Blender"><img src="https://raw.githubusercontent.com/danielsobrado/Codex-and-Blender/e2d41423437e7ed9142ab2991a8b68d15ea85515/docs/images/forestInterior.jpg" width="100%" alt="Image from Codex and Blender" /></a><br><sub><b>Codex and Blender</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/flowith-ai/OpenShanshui"><img src="https://raw.githubusercontent.com/flowith-ai/OpenShanshui/a468ff02c67ef5e705d9072b2dd2dfb31346e6f4/docs/stills/still-1.0s.jpg" width="100%" alt="Image from OpenShanshui" /></a><br><sub><b>OpenShanshui</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Roboparty/Scene2Sim"><img src="https://repository-images.githubusercontent.com/1385212125/55550228-572a-4e1e-b6e8-b6d5269efd40" width="100%" alt="Image from Scene2Sim" /></a><br><sub><b>Scene2Sim</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Ivan666jjj/yuanmingyuan-restoration"><img src="https://raw.githubusercontent.com/Ivan666jjj/yuanmingyuan-restoration/a6818aca361a01295fe5a429f47bda1e44c0a648/public/images/restorations/haiyantang.webp" width="100%" alt="Image from Yuanmingyuan Digital Restoration" /></a><br><sub><b>Yuanmingyuan Digital Restoration</b></sub></td>
+</tr>
+</table>
 
 - **[Aetheris](https://github.com/yuechen-li-dev/Aetheris)** — Code-first boundary-representation CAD kernel in C# that compiles a typed modeling language into exact STEP AP242 solids, with sheet metal, FEA, manufacturing annotations and drawings.<br>
   `C#` `B-rep CAD` `STEP` · AGPL-3.0 · [Showcase](https://aetheris-difference-engine-showcase.yuechenli.workers.dev/) · [Development history](https://github.com/yuechen-li-dev/Aetheris/blob/HEAD/docs/development/history/README.md) · Built with GPT, Claude and Gemini models, per the author
@@ -179,9 +281,24 @@ Scripted modeling, CAD and reconstruction of real and imagined places and object
 - **[Yuanmingyuan Digital Restoration](https://github.com/Ivan666jjj/yuanmingyuan-restoration)** — Bilingual atlas reconstructing 77 Old Summer Palace scenes from 18th-century albums and Lei-family drawings, pairing Blender massing models with AI repaints and citing sources and prompts per scene.<br>
   `Blender` `Digital heritage` `Image models` · MIT · [Atlas](https://ivan666jjj.github.io/yuanmingyuan-restoration/) · [Scene data and prompts](https://github.com/Ivan666jjj/yuanmingyuan-restoration/blob/HEAD/src/data/scenes.json) · Image models recorded per scene
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 06 — Code-driven film, animation & audio
 
 Films, animation and sound produced from code, and the tools that render them.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/petergpt/cpp-3d-styles"><img src="https://raw.githubusercontent.com/petergpt/cpp-3d-styles/21d98c164488e72c8a36d21b4824247d39ea9118/films/sora-in-cpp/shots/coffee/frame.jpg" width="100%" alt="Image from C++ 3D Styles" /></a><br><sub><b>C++ 3D Styles</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/showlab/Code2Video"><img src="https://raw.githubusercontent.com/showlab/Code2Video/637509294e936b231d220bb555cf74eeedcb9dfd/assets/videos/veo/Hanoi.gif" width="100%" alt="Image from Code2Video" /></a><br><sub><b>Code2Video</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/kajisho5/ffmpeg-skill"><img src="https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0" width="100%" alt="Image from ffmpeg-skill" /></a><br><sub><b>ffmpeg-skill</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/heygen-com/hyperframes"><img src="https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375" width="100%" alt="Image from HyperFrames" /></a><br><sub><b>HyperFrames</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/OpenMontageInc/OpenMontage"><img src="https://repository-images.githubusercontent.com/1195360525/9b7633b4-c132-44c4-ad39-656c70b89d55" width="100%" alt="Image from OpenMontage" /></a><br><sub><b>OpenMontage</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/flowith-ai/remake-everything"><img src="https://raw.githubusercontent.com/flowith-ai/remake-everything/893710ab55d89f3301dca854f3911b9b59c3a705/docs/media/wall.webp" width="100%" alt="Image from Remake Everything" /></a><br><sub><b>Remake Everything</b></sub></td>
+</tr>
+</table>
 
 - **[C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles)** — 630 six-second C++ 3D style studies and 15 longer films, each with source and a look recipe, plus an agent skill that adapts a chosen style to a new story.<br>
   `C++` `Metal` `Agent Skills` · MIT · [Gallery](https://cpp-3d-styles.petergostev.chatgpt.site/) · [Skill](https://github.com/petergpt/cpp-3d-styles/blob/main/skills/code-to-video-cpp/SKILL.md)
@@ -210,9 +327,22 @@ Films, animation and sound produced from code, and the tools that render them.
 - **[Zero Likes](https://github.com/simonw/zero-likes)** — Thirty-second vertical short composited on the CPU in C++ from six generated image triptychs, with simulated tears, procedural coins, a synthesized score and narration, and a hash-checked render.<br>
   `C++` `CPU rendering` `FFmpeg` · *No license* · [Film](https://static.simonwillison.net/static/2026/slop-video.mp4) · [Prompts](https://github.com/simonw/zero-likes/blob/HEAD/Zero-Likes-prompts.md) · Made with GPT-6.3 Astra in the ChatGPT app, per the author
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 07 — Creative applications & experimental interfaces
 
 Tools for making things, with AI agents or models inside the workflow.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Adam-CAD/CADAM"><img src="https://raw.githubusercontent.com/Adam-CAD/CADAM/f48474f129358ae2c338c2e578f4711eb6c2ba06/benchmarks/13-v8-engine.gif" width="100%" alt="Image from CADAM" /></a><br><sub><b>CADAM</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Misakago/langcore-live2d-studio"><img src="https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/8f5021d61034fc10957e4776c4bf114c43c88404/docs/previews/studio-desktop.webp" width="100%" alt="Image from LangCore Live2D Studio" /></a><br><sub><b>LangCore Live2D Studio</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/gulnoorCheema/OpenEngineering"><img src="https://gulnoorcheema.github.io/OpenEngineering/social/home.png" width="100%" alt="Image from OpenEngineering" /></a><br><sub><b>OpenEngineering</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Robinnnnn/yt-guitar-tabs"><img src="https://raw.githubusercontent.com/Robinnnnn/yt-guitar-tabs/03b4e2a1e1d957bed138925c0b02e874bd3d84a3/docs/images/autumn-leaves.jpg" width="100%" alt="Image from YouTube to Guitar Tabs" /></a><br><sub><b>YouTube to Guitar Tabs</b></sub></td>
+</tr>
+</table>
 
 - **[CADAM](https://github.com/Adam-CAD/CADAM)** — Browser text- and image-to-CAD app in which a language model writes parametric OpenSCAD, rendered with OpenSCAD-WASM; dimensions become live sliders and models export to STL, SCAD or DXF.<br>
   `OpenSCAD` `WebAssembly` `Parametric CAD` · GPL-3.0 · [App](https://adam.new/cadam) · [Example prompts and outputs](https://github.com/Adam-CAD/CADAM/tree/master/benchmarks)
@@ -226,9 +356,23 @@ Tools for making things, with AI agents or models inside the workflow.
 - **[YouTube to Guitar Tabs](https://github.com/Robinnnnn/yt-guitar-tabs)** — Turns solo guitar recordings into time-aligned tablature: a note detector and fretboard mapper draft it, an optional multimodal model reviews passages, and a gesture-driven player plays it back.<br>
   `Audio` `Python` `Agent Skills` · MIT · [App](https://youtubetoguitartabs.com/) · [Skill](https://github.com/Robinnnnn/yt-guitar-tabs/blob/HEAD/.agents/skills/yt-guitar-tabs/SKILL.md)
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 08 — Agent skills, tools & workflows
 
 Editor bridges, skills and toolkits that give agents real creative-engineering capabilities.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/samuelgursky/davinci-resolve-mcp"><img src="https://raw.githubusercontent.com/samuelgursky/davinci-resolve-mcp/0b150f773b4edbbf5e9944a76c6fc0c430107828/docs/images/control-panel/01-overview.png" width="100%" alt="Image from DaVinci Resolve MCP Server" /></a><br><sub><b>DaVinci Resolve MCP Server</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/healkeiser/fxhoudinimcp"><img src="https://repository-images.githubusercontent.com/1164114452/a00da9a8-bbc4-4861-b32a-f19e860fc249" width="100%" alt="Image from fxhoudinimcp" /></a><br><sub><b>fxhoudinimcp</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/instruktlabs/kiln"><img src="https://raw.githubusercontent.com/instruktlabs/kiln/abc397e776836998be8747401dd9596fc2cdc548/site/src/assets/live-games/sheepdog-sim.webp" width="100%" alt="Image from Kiln" /></a><br><sub><b>Kiln</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535" width="100%" alt="Image from MCP for Unity" /></a><br><sub><b>MCP for Unity</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/8beeeaaat/touchdesigner-mcp"><img src="https://raw.githubusercontent.com/8beeeaaat/touchdesigner-mcp/4a9aa4e73e0f9c39faf8398cb8cf91e2a5b0e774/assets/particle_on_youtube.png" width="100%" alt="Image from TouchDesigner MCP" /></a><br><sub><b>TouchDesigner MCP</b></sub></td>
+</tr>
+</table>
 
 - **[3DCodeVerse](https://github.com/gaoypeng/3dcodeverse)** — Research plugin that has coding agents write 3D objects and scenes as code (Blender, three.js, CadQuery, GLSL, URDF), with measure-render-gate tools, a judge subagent, training data and evals.<br>
   `Agent Skills` `Blender Python` `CadQuery` · Apache-2.0 · [Site](https://3dcodeverse.com) · [Harness](https://github.com/gaoypeng/3dcodeverse/blob/HEAD/harness/README.md) · [Paper](https://arxiv.org/abs/2610.22341)
@@ -266,9 +410,22 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 - **[Unreal MCP in Unreal Editor](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor)** — Epic's experimental MCP server inside the Unreal Editor: C++ or Python toolsets exposed through on-demand tool search, covering actors, Blueprints, materials, PCG, Sequencer and automation tests.<br>
   `Unreal Engine` `MCP` `Official docs` · Engine documentation
 
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
 ## 09 — Benchmarks & reproducible experiments
 
 Same prompts across models, published outputs and a stated method for judging them.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/dimitrismallis/CADTestBench"><img src="https://raw.githubusercontent.com/dimitrismallis/CADTestBench/a165711e35fc9f4f72e6bf50180b34c2cd2c016d/assets/CADTestBenchViewer.png" width="100%" alt="Image from CADTestBench" /></a><br><sub><b>CADTestBench</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/waynchi/gamedevbench"><img src="https://raw.githubusercontent.com/waynchi/gamedevbench/54589a477d6c1a15255707a861db6b01126797aa/assets/taxonomy-examples.png" width="100%" alt="Image from GameDevBench" /></a><br><sub><b>GameDevBench</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/nagi-studio/nagi-bench"><img src="https://bench.nagi.fun/og-1200.png?v=2026-10-19-3" width="100%" alt="Image from NAGI Bench" /></a><br><sub><b>NAGI Bench</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/vibeprevisbench/vibeprevisbench"><img src="https://raw.githubusercontent.com/vibeprevisbench/vibeprevisbench/ec8f54240f3842bb5265ef7864620639dbe4e1e4/assets/fig_stats_cards.png" width="100%" alt="Image from VibePrevisBench" /></a><br><sub><b>VibePrevisBench</b></sub></td>
+</tr>
+</table>
 
 - **[3DCodeBench](https://github.com/gaoypeng/3dcodebench)** — Models write Blender 5.0 Python that procedurally builds objects across 212 Infinigen-derived categories, scored on executability, image and shape similarity and judges, plus a human-preference arena.<br>
   `Blender Python` `Procedural 3D` `Arena` · Apache-2.0 · [Arena](https://www.3dcodebench.com/arena) · [Prompts](https://github.com/gaoypeng/3dcodebench/tree/main/prompts) · [Paper](https://arxiv.org/abs/2606.01057)
@@ -299,6 +456,8 @@ Same prompts across models, published outputs and a stated method for judging th
 
 - **[WorldBench](https://github.com/KrishBakshi/worldbench)** — Models turn one long floating-island specification into a single Three.js file, scored on a 280-point rubric through quote-checked code judging, frame review and pixel metrics.<br>
   `Three.js` `Rubric scoring` `LLM-as-judge` · MIT · [Site](https://worldbench.krishbakshi.com) · [Prompt](https://github.com/KrishBakshi/worldbench/blob/main/prompts/prompt.md) · [Paper](https://arxiv.org/abs/2610.10622)
+
+<p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
 ## 10 — Selected learning resources
 
@@ -351,4 +510,5 @@ The dedication covers only original material in this repository. It does not cov
 
 - the brand assets in [`assets/branding/`](assets/branding/), which remain all rights reserved by the project owner;
 - the short quotations from third-party sources kept as evidence in `research/candidates.jsonl`, which belong to their authors;
+- the project images shown in this README, which are linked from each project rather than stored here and belong to their authors;
 - the linked projects, each governed by its own license. Entries marked *No license* are publicly viewable but not open source; reusing them requires the author's permission.
