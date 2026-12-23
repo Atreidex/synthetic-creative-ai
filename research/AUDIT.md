@@ -72,7 +72,7 @@ The 626 resolved repositories add up as 10 + 43 + 40 + 191 + 342. The ledger hol
 
 Ledger outcomes after the first round: 10 featured, 65 accepted, 132 held, 131 rejected.
 
-After the second round, with 25 additions and one entry delisted: **363 records: 10 featured, 89 accepted, 133 held, 131 rejected.**
+After the second round, with 25 additions, one entry delisted and one submission held: **364 records: 10 featured, 89 accepted, 134 held, 131 rejected.**
 
 ### Published
 
@@ -108,7 +108,7 @@ First round:
 
 ### Held and rejected
 
-- **Held (133):** 56 by reviewers for missing evidence (no source, AI involvement not stated in the repository, very early work, rights questions such as redistributed game files or franchise characters), and 76 strong candidates held back by the editorial cut so that the first release stays selective, usually one representative per technique. One more, Ebru, was published in the first round and delisted on 2026-12-22 because its repository, demo and prompt file return HTTP 404. Every held record states its reason; they are the first queue for the next round.
+- **Held (134):** 56 by reviewers for missing evidence (no source, AI involvement not stated in the repository, very early work, rights questions such as redistributed game files or franchise characters), and 76 strong candidates held back by the editorial cut so that the first release stays selective, usually one representative per technique. One more, Ebru, was published in the first round and delisted on 2026-12-22 because its repository, demo and prompt file return HTTP 404. Another, OrkasVideoStudio, was submitted in issue 1 and overlaps with three listed entries. Every held record states its reason; they are the first queue for the next round.
 - **Rejected (131):** 55 after individual review (off-topic, thin one-shot output, promotional funnels, licensing that excludes reuse, superseded tools), 30 references that did not resolve, 19 general-purpose libraries, 11 off-topic or promotional repositories set aside by explicit rules, 8 forks, 2 empty repositories and 6 duplicates.
 
 ## Rights and licensing
