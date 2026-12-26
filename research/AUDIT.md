@@ -1,6 +1,6 @@
 # Audit and verification summary
 
-Technical audit of the two research rounds (2026-12-17 and 2026-12-22): how candidates were found and verified, what was decided and what remains open. Every count is measured from the rounds' files; none is estimated.
+Technical audit of the two research rounds (2026-12-17 and 2026-12-22) and the update of 2026-12-26: how candidates were found and verified, what was decided and what remains open. Every count is measured from the files of each pass; none is estimated.
 
 ## Method
 
@@ -25,6 +25,16 @@ The second round ran on 2026-12-22 and looked for work published since the first
 3. **Static review.** 799 unique projects were reviewed from their README, file tree and, for the serious ones, source and documentation. Nothing was cloned, installed or executed.
 4. **Editorial cut.** Reviewers proposed 130 additions; the 25 published on 2026-12-22 are recorded in the ledger. The other records of this round (held, rejected and pending) have not been merged into it yet.
 5. **Verification.** License files, canonical names, links, figures quoted in the descriptions and wording overlap with the original texts were checked by script against the sources.
+
+### Update of 2026-12-26
+
+A smaller pass looked only at work published since the second round.
+
+1. **Discovery.** GitHub repository search by creation day, from 2026-12-23 to 2026-12-26 (3,611 unique repositories that name the same models), and the repositories cited by six catalogs of that release. 4,245 unique repositories were resolved through the GitHub API; 18 references did not resolve.
+2. **Filter.** A script set aside repositories already reviewed, off-topic, promotional, older without a mention of the release, forked or nearly empty, and ranked the remaining 836 by signals of substance. Popularity metrics were not collected.
+3. **Static review.** 48 projects were read, chosen for how much they differ from the listed entries: README, file tree, license and, for the serious ones, design and test documents. Nothing was cloned, installed or executed.
+4. **Editorial cut.** 17 met the criteria and the 11 published on 2026-12-26 are recorded in the ledger. The other records of this update have not been merged into it yet.
+5. **Re-check.** The 96 GitHub repositories already listed were resolved again: none had been renamed, removed or newly archived. Three entries were corrected: ffmpeg-skill had been rewritten, which broke a link and its image; FPS-AnimBench had changed its method and the license of its assets; and How GPS Works had grown from thirteen to fifteen models.
 
 ## Evidence levels
 
@@ -72,28 +82,30 @@ The 626 resolved repositories add up as 10 + 43 + 40 + 191 + 342. The ledger hol
 
 Ledger outcomes after the first round: 10 featured, 65 accepted, 132 held, 131 rejected.
 
-After the second round, with 25 additions, one entry delisted and one submission held: **364 records: 10 featured, 89 accepted, 134 held, 131 rejected.**
+After the second round, with 25 additions, one entry delisted and one submission held: 364 records, of which 10 featured, 89 accepted, 134 held and 131 rejected.
+
+After the update of 2026-12-26, with 11 additions: **375 records: 10 featured, 100 accepted, 134 held, 131 rejected.**
 
 ### Published
 
-99 resources: 10 featured and 89 in nine categories.
+110 resources: 10 featured and 100 in nine categories.
 
 | Section | Entries |
 |---|---:|
 | Featured projects | 10 |
-| Games & interactive worlds | 12 |
-| Rendering, shaders & GPU engineering | 8 |
-| Procedural generation & simulations | 8 |
+| Games & interactive worlds | 13 |
+| Rendering, shaders & GPU engineering | 11 |
+| Procedural generation & simulations | 10 |
 | Blender, 3D modeling & reconstruction | 10 |
-| Code-driven film, animation & audio | 12 |
-| Creative applications & experimental interfaces | 7 |
-| Agent skills, tools & workflows | 16 |
-| Benchmarks & reproducible experiments | 12 |
+| Code-driven film, animation & audio | 13 |
+| Creative applications & experimental interfaces | 8 |
+| Agent skills, tools & workflows | 17 |
+| Benchmarks & reproducible experiments | 14 |
 | Selected learning resources | 4 |
 
-- Relationship to AI: 43 built with agents, 37 agent tooling, 12 benchmarks, 6 with partially documented AI involvement, 1 general tool.
-- First discovery route: 25 from the secondary catalogs, 23 from the seed list, 23 from the discovery passes and 3 from the primary dataset of the first round; 17 from GitHub search, 5 from catalogs and 3 from web search or links in other candidates in the second.
-- All 99 were inspected at the source (VERIFIED SOURCE). None has been reproduced.
+- Relationship to AI: 51 built with agents, 38 agent tooling, 14 benchmarks, 6 with partially documented AI involvement, 1 general tool.
+- First discovery route: 25 from the secondary catalogs, 23 from the seed list, 23 from the discovery passes and 3 from the primary dataset of the first round; 17 from GitHub search, 5 from catalogs and 3 from web search or links in other candidates in the second; and 11 from GitHub search in the update.
+- All 110 were inspected at the source (VERIFIED SOURCE). None has been reproduced.
 - Featured entries need a declared license; for that reason Vibecode Benchmarks, whose results are unlicensed gists, is listed under benchmarks.
 - Of the 46 seed repositories: 4 featured, 18 accepted, 15 held, 9 rejected. The 3 seed gists were merged into the Vibecode Benchmarks entry.
 
@@ -113,11 +125,11 @@ First round:
 
 ## Rights and licensing
 
-Published entries by license, as detected by GitHub: MIT 57, Apache-2.0 15, AGPL-3.0 5, GPL-3.0 4, GPL-2.0 1, CC-BY-SA-4.0 1, Unlicense 1, not classifiable by GitHub (NOASSERTION) 4, none declared 11. The Codrops tutorial is counted by the license of its code repository.
+Published entries by license, as detected by GitHub: MIT 67, Apache-2.0 15, AGPL-3.0 5, GPL-3.0 5, Unlicense 2, GPL-2.0 1, CC-BY-SA-4.0 1, not classifiable by GitHub (NOASSERTION) 3, none declared 11. The Codrops tutorial is counted by the license of its code repository.
 
-- The four NOASSERTION entries carry standard licenses that GitHub cannot classify, and the README spells them out: vork is `MIT OR Apache-2.0`, How GPS Works is MIT with third-party notices, SuperForge GT is Zlib with CC0-1.0 documentation, and FPS-AnimBench is MIT with a CC0-1.0 rig and scenes.
+- The three NOASSERTION entries carry standard licenses that GitHub cannot classify, and the README spells them out: vork is `MIT OR Apache-2.0`, How GPS Works is MIT with a CC BY 4.0 prompt and page text, and SuperForge GT is Zlib with CC0-1.0 documentation.
 - The 11 entries without a declared license are marked *No license* in the README (the Unreal MCP documentation and the Game Studio plugin carry more precise labels). They are publicly viewable, not open source.
-- Split or inconsistent licensing noted in the ledger: World of Oldcraft (MIT code, CC BY 4.0 art); LangCore Live2D Studio (AGPL-3.0 code, CC BY-NC-ND character art); Scene2Sim (README badge says Apache-2.0, while its license file and provenance notes say MIT); the Game Studio plugin (MIT declared in its manifest, no repository license detected); SUPRA (MIT code, generated assets under the terms of the models that made them); By Taking Away (Apache-2.0 code, tools and shapes, with the essay text and title picture all rights reserved); 天宫 (Apache-2.0, with CC BY 4.0 samples in its score); the Codrops chess tutorial (MIT code, article without an open license).
+- Split or inconsistent licensing noted in the ledger: World of Oldcraft (MIT code, CC BY 4.0 art); LangCore Live2D Studio (AGPL-3.0 code, CC BY-NC-ND character art); Scene2Sim (README badge says Apache-2.0, while its license file and provenance notes say MIT); the Game Studio plugin (MIT declared in its manifest, no repository license detected); SUPRA (MIT code, generated assets under the terms of the models that made them); By Taking Away (Apache-2.0 code, tools and shapes, with the essay text and title picture all rights reserved); 天宫 (Apache-2.0, with CC BY 4.0 samples in its score); the Codrops chess tutorial (MIT code, article without an open license); Lamplit (GPL-3.0 chip and finished scenes, MIT scene maker and kit); Babbage's Difference Engine No. 2 (MIT code, CC BY-NC-SA 4.0 models, traced shapes and notes); Imago (MIT code, CC BY-NC 4.0 assets); Compute Belief (MIT code, CC BY 4.0 data and text); Nobody designed this animal (MIT code and genomes; film, images and sound outside the license); FPS-AnimBench (MIT code, CC BY 4.0 rig, scenes and animations since its version 0.2, CC0-1.0 before).
 - Copyleft entries (AGPL-3.0, GPL-3.0, GPL-2.0) carry obligations for anyone who reuses their code.
 - Fan works set in someone else's fictional world are listed only when they use their own code and assets or follow the rights holder's published fan-work guidelines, and they are labeled *Unofficial fan work*. Two published entries carry the label (Asia One, Gensokyo 3D); a fan game that reuses a franchise's characters without a stated permission is held for a rights review.
 - Nothing from third parties is redistributed here: no code, images or videos. The README only links; the ledger keeps short quotations as evidence. The only images in the repository are the owner's brand assets.
@@ -132,14 +144,14 @@ Published entries by license, as detected by GitHub: MIT 57, Apache-2.0 15, AGPL
 
 ## Images
 
-- Reviewed on 2026-12-21, and on 2026-12-22 for the second round. For each published project with a declared license, candidate images were taken from what its author published: images in the project README, the repository's custom social preview, or the `og:image` of its project page. One image per project was chosen by eye; the 11 published projects without a declared license get none.
-- 67 of the 99 entries show an image (8 of the 10 featured projects). The other 32: 11 have no declared license, 11 publish no suitable image, 2 offer only files over about 8 MB, 5 offer only images whose file path names an AI model or vendor, 1 offers only an image that displays a model name, and 2 sit in a section with fewer than three images, where no gallery is shown.
+- Reviewed on 2026-12-21, on 2026-12-22 for the second round and on 2026-12-26 for the update. For each published project with a declared license, candidate images were taken from what its author published: images in the project README, the repository's custom social preview, or the `og:image` of its project page. One image per project was chosen by eye; the 11 published projects without a declared license get none.
+- 77 of the 110 entries show an image (8 of the 10 featured projects). The other 33: 11 have no declared license, 11 publish no suitable image, 2 offer only files over about 8 MB, 5 offer only images whose file path names an AI model or vendor, 1 offers only an image that displays a model name, 1 leaves its images outside its license, and 2 sit in a section with fewer than three images, where no gallery is shown.
 - Images are linked, never copied into this repository. Repository files are pinned to a commit; social previews, uploaded attachments and project-page images use the author's URL and can change. The ledger records each one in `image_url`.
 
 ## Attribution
 
-- In the README, 45 entries carry an attribution marked *per the author*, 8 cite only commit metadata or project documentation (*per the repository history* or *per the repository docs*), 5 record models per run, result or scene, and 1 notes an agent workflow without a named model. 40 entries carry no attribution note, mostly tools and benchmarks.
-- In the ledger, 69 published records have an author-reported model attribution. The 11 not shown in the README name models that a tool uses at runtime or that a benchmark evaluates, which are not build claims.
+- In the README, 53 entries carry an attribution marked *per the author*, 11 cite only commit metadata or project documentation (*per the repository history* or *per the repository docs*), 5 record models per run, result or scene, and 1 notes an agent workflow without a named model. 40 entries carry no attribution note, mostly tools and benchmarks.
+- In the ledger, 80 published records have an author-reported model attribution. The 11 not shown in the README name models that a tool uses at runtime or that a benchmark evaluates, which are not build claims.
 - Attributions found only in third-party catalogs are not repeated in the README; the ledger marks them UNVERIFIED.
 - When a project was published before the release of the model version it names, the entry follows the author's own statement and never the commit trailers, which can show another version. Where two statements disagree (天宫: README against commit trailers; bide: README against the author's launch post), the entry follows the README and the ledger records the conflict.
 
@@ -148,12 +160,13 @@ Published entries by license, as detected by GitHub: MIT 57, Apache-2.0 15, AGPL
 - Static inspection only. No project was built or run, so no entry is REPRODUCED.
 - Model attributions are the authors' statements, or commit metadata, and were not independently confirmed.
 - Social-media posts were not fetched; claims that exist only there are treated as unverified.
-- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
+- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
 - Three canonical sources are web pages rather than repositories (Vibecode Benchmarks, Epic's Unreal MCP documentation, the Codrops chess tutorial) and can change without version history.
 - Some non-GitHub pages found during discovery (vendor documentation, papers) were read through search summaries; entries that rely on them cite only what could be confirmed.
 - `blender.org` refused automated access, so the official Blender Lab MCP server is held rather than listed.
+- 789 candidates that passed the filter of the update were not individually reviewed.
 - The first round is a snapshot of 2026-12-17. 342 lower-ranked candidates were not individually reviewed, and good projects may be among them.
-- The second round is a snapshot of 2026-12-22: 17 of its 25 entries point to repositories created on or after 2026-12-21, so licenses, links and names should be checked again soon. Ebru, verified on 2026-12-17, stopped resolving within five days.
+- The second round is a snapshot of 2026-12-22: 17 of its 25 entries point to repositories created on or after 2026-12-21, so licenses, links and names should be checked again soon. Ebru, verified on 2026-12-17, stopped resolving within five days. The 11 repositories added on 2026-12-26 were less than a week old.
 - An earlier research document referenced in the project brief was not available for this round.
 
 ## Known issues
@@ -164,4 +177,4 @@ Published entries by license, as detected by GitHub: MIT 57, Apache-2.0 15, AGPL
 4. Epic's account of shipping Unreal Engine 5.9 for the web with an agent swarm could not be read in full; held.
 5. The ACM DOI link resolves, but the publisher blocks automated clients; confirm the landing page by hand.
 6. Still open from the first round: the 76 editorially held candidates, the 342 unreviewed candidates and the indexes listed in [`SOURCES.md`](SOURCES.md), which the second round read only to find new repositories.
-7. The held, rejected and pending records of the second round are not in the ledger yet.
+7. The held, rejected and pending records of the second round and of the update of 2026-12-26 are not in the ledger yet.

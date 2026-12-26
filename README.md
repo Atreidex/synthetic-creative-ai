@@ -10,7 +10,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>99 projects, each checked against its original source on 2026-12-17 or 2026-12-22. Nothing listed has been run or reproduced by the maintainers yet.</sub>
+<sub>110 projects, each checked against its original source between 2026-12-17 and 2026-12-26. Nothing listed has been run or reproduced by the maintainers yet.</sub>
 
 ## Editorial philosophy
 
@@ -141,10 +141,11 @@ Playable games and explorable worlds with published source and a documented proc
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/breineng/how-to-suck"><img src="https://img.itch.zone/aW1nLzI5ODk0MzA3LnBuZw==/original/R8ScKX.png" width="100%" alt="Image from How To Suck" /></a><br><sub><b>How To Suck</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/hasan-furkan/imago-vr"><img src="https://raw.githubusercontent.com/hasan-furkan/imago-vr/27454d3ca696e35558f4eb3ca988033cf0269d00/public/share.jpg" width="100%" alt="Image from Imago" /></a><br><sub><b>Imago</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/SamG-Coder/instar"><img src="https://raw.githubusercontent.com/SamG-Coder/instar/eaa9dcf593e51f6fa270d8c91a324e693e7eac48/docs/colony.jpg" width="100%" alt="Image from INSTAR: Kingdoms of the Leaf Litter" /></a><br><sub><b>INSTAR: Kingdoms of the Leaf Litter</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/LeeHongji/last-light-arcade"><img src="https://raw.githubusercontent.com/LeeHongji/last-light-arcade/2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d/docs/media/knee-down-mesa.png" width="100%" alt="Image from Last Light Arcade" /></a><br><sub><b>Last Light Arcade</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/LeeHongji/last-light-arcade"><img src="https://raw.githubusercontent.com/LeeHongji/last-light-arcade/2ad9ac50341ee8f0bf1e1ab7b77e2bf4d0cda32d/docs/media/knee-down-mesa.png" width="100%" alt="Image from Last Light Arcade" /></a><br><sub><b>Last Light Arcade</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/jreinach-alt/sf-gt"><img src="https://raw.githubusercontent.com/jreinach-alt/sf-gt/2bced66d01054d418f6c98500994655d8dbefd89/docs/readme/greywall_dam.png" width="100%" alt="Image from SuperForge GT" /></a><br><sub><b>SuperForge GT</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/petruhonk/supra"><img src="https://raw.githubusercontent.com/petruhonk/supra/29e8109bead81445ceb4b993c36478ba6dd80016/docs/screenshots.jpg" width="100%" alt="Image from SUPRA" /></a><br><sub><b>SUPRA</b></sub></td>
 </tr>
@@ -167,6 +168,9 @@ Playable games and explorable worlds with published source and a documented proc
 
 - **[How To Suck](https://github.com/breineng/how-to-suck)** — First-person co-op Unity game for up to four players with host-authoritative networked simulation, suction physics, loot fired as projectiles, online lobbies and Blender-made assets.<br>
   `Unity` `C#` `Netcode` · MIT · [Play](https://breineng.itch.io/how-to-suck) · [Implementation plan](https://github.com/breineng/how-to-suck/blob/HEAD/docs/implementation-plan/README.md) · [Video](https://www.youtube.com/watch?v=tvfLzNi_Xsw) · Built with GPT-6 Astra in Codex, per the author
+
+- **[Imago](https://github.com/hasan-furkan/imago-vr)** — Three-minute WebXR story for bare hands in a night-time palm house: a giant moth generated in Python answers lamp and touch, and the held lamp relights a prerendered building using stored depth.<br>
+  `WebXR` `React Three Fiber` `Procedural character` · MIT (code), CC BY-NC 4.0 (assets) · [Demo](https://imago.ihfk.me) · [Fur study](https://github.com/hasan-furkan/imago-vr/blob/main/docs/FUR.md) · Built with Claude Opus 5.6, per the author
 
 - **[INSTAR: Kingdoms of the Leaf Litter](https://github.com/SamG-Coder/instar)** — Browser real-time strategy game among insects: a fixed-point deterministic Rust simulation compiled to WebAssembly, WebGPU rendering, WebRTC lockstep that survives losing the host, and scripts that generate every model, texture and sound.<br>
   `Rust` `WebGPU` `Lockstep netcode` · MIT · [Play](https://samg-coder.github.io/instar/) · [Design rules](https://github.com/SamG-Coder/instar/blob/main/docs/DESIGN.md) · [Asset pipeline](https://github.com/SamG-Coder/instar/blob/main/docs/ASSETS.md) · Built with Claude Opus 5.6, per the repository history
@@ -200,6 +204,11 @@ Renderers, engines and shader collections written with or for coding agents.
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/jakildev/IrredenEngine"><img src="https://raw.githubusercontent.com/jakildev/IrredenEngine/c0457ccf5739ce1eca6732bed5424e8699e01bb1/docs/images/irriden_engine_baner.png" width="100%" alt="Image from Irreden Engine" /></a><br><sub><b>Irreden Engine</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/locke-explorations/lamplit"><img src="https://raw.githubusercontent.com/locke-explorations/lamplit/49c17e95dc2d24d6bf9cdf1432dc7707018f06b1/media/lakeside-walk-still.webp" width="100%" alt="Image from Lamplit" /></a><br><sub><b>Lamplit</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/goodside/pelican-20k"><img src="https://raw.githubusercontent.com/goodside/pelican-20k/efb19dc46529e625e827fd2cb8d22bd54096bb49/docs/preview.jpg" width="100%" alt="Image from Pelican on a bicycle, in 20KB" /></a><br><sub><b>Pelican on a bicycle, in 20KB</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/ukslim/the-rain-knows"><img src="https://raw.githubusercontent.com/ukslim/the-rain-knows/7ce8ad46c98b74d16d5142116c65197948b8feea/public/share.jpg" width="100%" alt="Image from The Rain Knows" /></a><br><sub><b>The Rain Knows</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/meshy-dev/ThreeRT"><img src="https://raw.githubusercontent.com/meshy-dev/ThreeRT/055fd112000c23a1e5ea59f52f7a0dcab470ff7f/site/media/bistro/hero-three.webp" width="100%" alt="Image from ThreeRT" /></a><br><sub><b>ThreeRT</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/sergioffpc/umbra"><img src="https://raw.githubusercontent.com/sergioffpc/umbra/c7d1dcb4ffec02b42f5438d89711180e9767ae2e/docs/images/showcase.png" width="100%" alt="Image from Umbra" /></a><br><sub><b>Umbra</b></sub></td>
 </tr>
@@ -221,6 +230,15 @@ Renderers, engines and shader collections written with or for coding agents.
 - **[Irreden Engine](https://github.com/jakildev/IrredenEngine)** — Isometric voxel engine in C++23 with OpenGL and Metal backends and ECS prefabs, now developed by a fleet of coding agents with render-verification and backend-parity skills.<br>
   `C++23` `OpenGL` `Metal` · MIT · [Agent fleet](https://github.com/jakildev/IrredenEngine/blob/master/docs/fleet/README.md) · Claude Code agent fleet, per the repository docs
 
+- **[Lamplit](https://github.com/locke-explorations/lamplit)** — Colored light for Game Boy Color scenes in two forms: a browser tool that bakes switchable lamps into ordinary cartridges, and an FPGA core for one handheld that computes glow and shadows live.<br>
+  `Game Boy Color` `FPGA` `Baked lighting` · GPL-3.0 (chip, scenes), MIT (maker, kit) · [Play](https://locke-explorations.github.io/lamplit/play.html) · [Scene maker](https://locke-explorations.github.io/lamplit/maker.html) · [Test record](https://github.com/locke-explorations/lamplit/blob/main/TESTED.md) · Built with Claude Opus 5.6, per the author
+
+- **[Pelican on a bicycle, in 20KB](https://github.com/goodside/pelican-20k)** — Eighty-two-second Linux demo whose 20,477-byte executable holds every scene and the soundtrack: signed-distance shapes, a score-driven synthesizer and a custom context-mixing packer, with a byte budget per part.<br>
+  `Demoscene` `GLSL` `Size coding` · MIT · [Video](https://github.com/goodside/pelican-20k/releases/latest) · [Direction](https://github.com/goodside/pelican-20k#how-it-was-made) · [Build notes](https://github.com/goodside/pelican-20k/blob/main/docs/NOTES.md) · Built with Claude Opus 5.6, per the author
+
+- **[The Rain Knows](https://github.com/ukslim/the-rain-knows)** — Inverse caustics in WebGPU: gradient descent times and places some 4,500 drops so their ripples briefly focus sunlight into a picture, and touching the pool makes the solver re-aim the remaining rain.<br>
+  `WebGPU` `Caustics` `Inverse design` · Unlicense · [Demo](https://john.hartnup.uk/the-rain-knows/) · [Brief](https://github.com/ukslim/the-rain-knows/blob/main/brief.md) · [Decisions](https://github.com/ukslim/the-rain-knows/blob/main/DECISIONS.md) · Built with Claude Opus 5.6, per the author
+
 - **[ThreeRT](https://github.com/meshy-dev/ThreeRT)** — Native runtime for three.js on wgpu: a drop-in path-traced renderer for ray-tracing GPUs, hybrid ray tracing for the WebGPU renderer, and small desktop and mobile app packaging.<br>
   `three.js` `Rust` `Path tracing` · MIT · [Site](https://threert.dev) · [Agent skills](https://github.com/meshy-dev/ThreeRT/tree/main/.claude/skills) · Recent commits co-authored by coding agents, per the repository history
 
@@ -241,20 +259,24 @@ Worlds, terrain, vegetation and physical systems generated from rules and mathem
 
 <table>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Entract/babbage-difference-engine"><img src="https://raw.githubusercontent.com/Entract/babbage-difference-engine/cbd0b947cd23d9a9abba82d923283c7c58045338/site/img/card.jpg" width="100%" alt="Image from Babbage's Difference Engine No. 2" /></a><br><sub><b>Babbage's Difference Engine No. 2</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Chaotic-Pendulum/Gensokyo-3D"><img src="https://raw.githubusercontent.com/Chaotic-Pendulum/Gensokyo-3D/0f4b4c13c4bd850d8136ff0e98b4234c78c7b6a1/Gallery/scenes/01.jpg" width="100%" alt="Image from Gensokyo 3D" /></a><br><sub><b>Gensokyo 3D</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/DaMacDev/ExpoRush"><img src="https://raw.githubusercontent.com/DaMacDev/ExpoRush/3c4b261f86e797e2cbb44f9825f6b389af208e0b/docs/readme-hero.jpg" width="100%" alt="Image from LAAS (ExpoRush)" /></a><br><sub><b>LAAS (ExpoRush)</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/timkosters/murmuration-simulator"><img src="https://raw.githubusercontent.com/timkosters/murmuration-simulator/7f0d756a5509063cce2b25d69e0bb9e997fd0ba7/docs/whole-flock.jpg" width="100%" alt="Image from Murmuration Simulator" /></a><br><sub><b>Murmuration Simulator</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/timkosters/murmuration-simulator"><img src="https://raw.githubusercontent.com/timkosters/murmuration-simulator/7f0d756a5509063cce2b25d69e0bb9e997fd0ba7/docs/whole-flock.jpg" width="100%" alt="Image from Murmuration Simulator" /></a><br><sub><b>Murmuration Simulator</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/freakme83/robarista"><img src="https://raw.githubusercontent.com/freakme83/robarista/05736974a43cc6f72615e165f4b886377433de69/docs/media/preview.gif" width="100%" alt="Image from Robarista" /></a><br><sub><b>Robarista</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/rreusser/rreusser.github.io"><img src="https://repository-images.githubusercontent.com/1031082257/3f396e51-f7f5-4d3e-89d1-0352f2f1403e" width="100%" alt="Image from rreusser.github.io notebooks" /></a><br><sub><b>rreusser.github.io notebooks</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/greggman/sedon"><img src="https://repository-images.githubusercontent.com/1244176516/3e0f821e-1fae-4a86-9edd-3a2eca3e3adf" width="100%" alt="Image from Sedon" /></a><br><sub><b>Sedon</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/greggman/sedon"><img src="https://repository-images.githubusercontent.com/1244176516/3e0f821e-1fae-4a86-9edd-3a2eca3e3adf" width="100%" alt="Image from Sedon" /></a><br><sub><b>Sedon</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/SamG-Coder/ProcThreeTree"><img src="https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/2bb8c3a6348533b3d3d4b739ebeff6338530f264/docs/images/scene-designer.webp" width="100%" alt="Image from TreeGen Studio" /></a><br><sub><b>TreeGen Studio</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/raguilar011095/planet_heightmap_generation"><img src="https://orogen.studio/preview.png" width="100%" alt="Image from World Orogen" /></a><br><sub><b>World Orogen</b></sub></td>
 </tr>
 </table>
+
+- **[Babbage's Difference Engine No. 2](https://github.com/Entract/babbage-difference-engine)** — Simulated 1840s calculating machine with parts measured from scans of its inventor's drawings: wheels and levers push each other by contact, sums are read from where they stop, and sabotaged versions must fail.<br>
+  `Contact simulation` `Three.js` `Historical reconstruction` · MIT (code), CC BY-NC-SA 4.0 (models, notes) · [Demo](https://guyentract.com/babbage/) · [How it was checked](https://guyentract.com/babbage/making.html) · [Readings](https://github.com/Entract/babbage-difference-engine/tree/main/readings) · Built with Claude Opus 5.6, with a second reading by Astra 6.3 in Codex, per the author
 
 - **[Gensokyo 3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D)** — Procedurally modeled Touhou fan world: Blender Python modeling scripts, a custom C++/Direct3D 11 walkthrough engine across 33 regions, and frame-reproducible shot scripts for a Cycles short.<br>
   `C++` `Direct3D 11` `Blender Python` · MIT · [Film and builds](https://github.com/Chaotic-Pendulum/Gensokyo-3D/releases/tag/film-4k-v1.0) · Unofficial fan work. Built with GPT-6.3 Astra, per the author
@@ -264,6 +286,9 @@ Worlds, terrain, vegetation and physical systems generated from rules and mathem
 
 - **[Murmuration Simulator](https://github.com/timkosters/murmuration-simulator)** — Browser flight among ten thousand birds simulated in C compiled to WebAssembly SIMD, where each bird follows its seven nearest neighbours; four species use published flocking studies, with terrain from map data and scripted Blender models.<br>
   `WebAssembly` `Flocking` `Three.js` · MIT · [Demo](https://www.timourkosters.com/explorations/murmuration-simulator) · Built with Claude Opus 5.6, per the author
+
+- **[Nobody designed this animal](https://github.com/Yusufkuscu/nobody-designed-this-animal)** — Creatures evolved in MuJoCo from random bones and joints, then given skin and filmed in Blender as a short documentary; genomes, a summarizing prompt and the scoring rules that evolution exploited are published.<br>
+  `MuJoCo` `Evolutionary simulation` `Blender Python` · MIT (code, genomes); film, images and sound not covered · [Film](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/main/docs/film.mp4) · [Prompt](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/main/PROMPT.md) · [Run records](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/main/evolution/runs.csv) · Built with Claude Opus 5.6, per the author
 
 - **[Robarista](https://github.com/freakme83/robarista)** — Simulated robot arm that finds a randomly placed cup, pulls an espresso and serves it in MuJoCo, published as a one-prompt experiment with untouched code, a development log and 300 randomized trials, failures included.<br>
   `MuJoCo` `Motion planning` `Three.js` · MIT · [Prompt](https://github.com/freakme83/robarista/blob/main/PROMPT.txt) · [Validation](https://github.com/freakme83/robarista/blob/main/docs/VALIDATION.md) · [Development log](https://github.com/freakme83/robarista/blob/main/docs/DEVELOPMENT_LOG.md) · [Film](https://github.com/freakme83/robarista/releases/download/v1.0.0/robarista.mp4) · Built with Claude Opus 5.6 from one prompt, per the author
@@ -342,13 +367,16 @@ Films, animation and sound produced from code, and the tools that render them.
 <td width="33%" align="center" valign="top"><a href="https://github.com/showlab/Code2Video"><img src="https://raw.githubusercontent.com/showlab/Code2Video/637509294e936b231d220bb555cf74eeedcb9dfd/assets/videos/veo/Hanoi.gif" width="100%" alt="Image from Code2Video" /></a><br><sub><b>Code2Video</b></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://github.com/kajisho5/ffmpeg-skill"><img src="https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0" width="100%" alt="Image from ffmpeg-skill" /></a><br><sub><b>ffmpeg-skill</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/kajisho5/ffmpeg-skill"><img src="https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/0fb5316d31e568f06b5c96856d1f892d503e3449/brand/social-preview.jpg" width="100%" alt="Image from ffmpeg-skill" /></a><br><sub><b>ffmpeg-skill</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Meenic/firing-order"><img src="https://raw.githubusercontent.com/Meenic/firing-order/3fca86de542cb09463357f49e6f981f1e308d6f1/media/screenshot.png" width="100%" alt="Image from Firing Order" /></a><br><sub><b>Firing Order</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/heygen-com/hyperframes"><img src="https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375" width="100%" alt="Image from HyperFrames" /></a><br><sub><b>HyperFrames</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/OpenMontageInc/OpenMontage"><img src="https://repository-images.githubusercontent.com/1195360525/9b7633b4-c132-44c4-ad39-656c70b89d55" width="100%" alt="Image from OpenMontage" /></a><br><sub><b>OpenMontage</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/OpenMontageInc/OpenMontage"><img src="https://repository-images.githubusercontent.com/1195360525/9b7633b4-c132-44c4-ad39-656c70b89d55" width="100%" alt="Image from OpenMontage" /></a><br><sub><b>OpenMontage</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/flowith-ai/remake-everything"><img src="https://raw.githubusercontent.com/flowith-ai/remake-everything/893710ab55d89f3301dca854f3911b9b59c3a705/docs/media/wall.webp" width="100%" alt="Image from Remake Everything" /></a><br><sub><b>Remake Everything</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/anstapnever/snow-globe"><img src="https://raw.githubusercontent.com/anstapnever/snow-globe/941f15439b6ca7e5333f7a355eca8f0dd87a05b8/docs/stills/poster.jpg" width="100%" alt="Image from Snow Globe" /></a><br><sub><b>Snow Globe</b></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/dososo/tiangong"><img src="https://raw.githubusercontent.com/dososo/tiangong/367670fa0e1101d1d123679d2f4308ec5c1d365d/media/cover.jpg" width="100%" alt="Image from 天宫 · The Celestial Palace" /></a><br><sub><b>天宫 · The Celestial Palace</b></sub></td>
 </tr>
 </table>
@@ -362,8 +390,11 @@ Films, animation and sound produced from code, and the tools that render them.
 - **[Code2Video](https://github.com/showlab/Code2Video)** — Planner, coder and critic agents storyboard, write and visually refine Manim code for educational videos, evaluated on the released MMMC set against pixel-space video generators.<br>
   `Manim` `Python` `Multi-agent` · MIT · [Project page](https://showlab.github.io/Code2Video/) · [Paper](https://arxiv.org/abs/2510.01174)
 
-- **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Agent skill and MCP server wrapping 41 typed local FFmpeg tools (cuts, captions, reframing, loudness, multicam, delivery checks), with generated schemas and verification of every output.<br>
-  `FFmpeg` `MCP` `Agent Skills` · MIT · [Docs](https://kajisho5.github.io/ffmpeg-skill/) · [Skill](https://github.com/kajisho5/ffmpeg-skill/blob/main/SKILL.md)
+- **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Local video-editing program for agents, written in Rust around FFmpeg: one command combines cuts, reframing, captions and loudness in a single encode, then measures the written file; also served over MCP.<br>
+  `FFmpeg` `Rust` `MCP` · MIT · [Docs](https://kajisho5.github.io/ffmpeg-skill/) · [Skill](https://github.com/kajisho5/ffmpeg-skill/blob/main/skills/ffmpeg-skill/SKILL.md)
+
+- **[Firing Order](https://github.com/Meenic/firing-order)** — Combustion engines heard live in a terminal from one C++ file: valve timing, gas flow and pipe pressure waves make the sound while a simulated clutch, gearbox and car load the crankshaft.<br>
+  `Physical modeling` `C++` `Real-time audio` · MIT · [Releases](https://github.com/Meenic/firing-order/releases/latest) · [Source](https://github.com/Meenic/firing-order/blob/main/firing-order.cpp) · Original code written with Claude Opus 5.6, per the author
 
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** — Renderer that steps timed HTML, CSS and JavaScript compositions frame by frame in headless Chrome and encodes reproducible MP4 with FFmpeg; ships a CLI, a block catalog and agent skills.<br>
   `HTML/CSS` `Headless Chrome` `FFmpeg` · Apache-2.0 · [Examples](https://hyperframes.heygen.com/examples) · [Skills](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes)
@@ -402,8 +433,11 @@ Tools for making things, with AI agents or models inside the workflow.
 <td width="33%" align="center" valign="top"><a href="https://github.com/Misakago/langcore-live2d-studio"><img src="https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/8f5021d61034fc10957e4776c4bf114c43c88404/docs/previews/studio-desktop.webp" width="100%" alt="Image from LangCore Live2D Studio" /></a><br><sub><b>LangCore Live2D Studio</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Rektoooooo/nothing-but-nand"><img src="https://raw.githubusercontent.com/Rektoooooo/nothing-but-nand/0bd44b2d61bdc097578f653c6ad9c9609b86ed61/preview.jpg" width="100%" alt="Image from Nothing but NAND" /></a><br><sub><b>Nothing but NAND</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/gulnoorCheema/OpenEngineering"><img src="https://gulnoorcheema.github.io/OpenEngineering/social/home.png" width="100%" alt="Image from OpenEngineering" /></a><br><sub><b>OpenEngineering</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/ukslim/stand-further-back"><img src="https://raw.githubusercontent.com/ukslim/stand-further-back/1042ce6b40cb667815720240a1c7b4d6ad0af615/public/share.jpg" width="100%" alt="Image from Stand Further Back" /></a><br><sub><b>Stand Further Back</b></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Robinnnnn/yt-guitar-tabs"><img src="https://raw.githubusercontent.com/Robinnnnn/yt-guitar-tabs/03b4e2a1e1d957bed138925c0b02e874bd3d84a3/docs/images/autumn-leaves.jpg" width="100%" alt="Image from YouTube to Guitar Tabs" /></a><br><sub><b>YouTube to Guitar Tabs</b></sub></td>
 </tr>
 </table>
@@ -416,6 +450,9 @@ Tools for making things, with AI agents or models inside the workflow.
 
 - **[LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)** — Browser workbench that rigs layered anime character art with a custom WebGL2 Bezier-warp deformer, pendulum hair physics and local MediaPipe face tracking, plus an agent skill for new characters.<br>
   `WebGL2` `MediaPipe` `Agent Skills` · AGPL-3.0 · [Demo](https://langcore-live2d-studio.togetherconsider.workers.dev/) · [Skill](https://github.com/Misakago/langcore-live2d-studio/blob/main/.agents/skills/nb3-live2d-studio/SKILL.md)
+
+- **[Nothing but NAND](https://github.com/Rektoooooo/nothing-but-nand)** — Small 8-bit computer simulated from 12,989 NAND gates that the page places and wires itself; it runs two games while viewers zoom down to transistors, trace a pixel backwards or jam a gate.<br>
+  `Logic simulation` `WebGL2` `Interactive explainer` · MIT · [Demo](https://nand.sebthe.dev) · [Instruction set](https://github.com/Rektoooooo/nothing-but-nand/blob/main/docs/isa.md) · [Tests](https://github.com/Rektoooooo/nothing-but-nand/tree/main/test) · Built with Claude Opus 5.6, per the author
 
 - **[OpenEngineering](https://github.com/gulnoorCheema/OpenEngineering)** — Scroll-driven interactive 3D explainers for engines, gears, differentials and watch escapements, with mechanics computed in tested TypeScript and editable Blender part sources.<br>
   `React Three Fiber` `TypeScript` `Blender` · MIT · [Site](https://gulnoorcheema.github.io/OpenEngineering/) · [Brief](https://github.com/gulnoorCheema/OpenEngineering/blob/HEAD/docs/ASTRA-BRIEF.md) · [Build log](https://github.com/gulnoorCheema/OpenEngineering/blob/HEAD/docs/BUILD-LOG.md) · Built with GPT-6 Astra, per the author
@@ -444,11 +481,14 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/bdhmin/interleaved-interfaces"><img src="https://raw.githubusercontent.com/bdhmin/interleaved-interfaces/ae50a532e68ab61473844586c45fa01eaeb3d476/docs/mortgage.gif" width="100%" alt="Image from Interleaved Interfaces" /></a><br><sub><b>Interleaved Interfaces</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/instruktlabs/kiln"><img src="https://raw.githubusercontent.com/instruktlabs/kiln/abc397e776836998be8747401dd9596fc2cdc548/site/src/assets/live-games/sheepdog-sim.webp" width="100%" alt="Image from Kiln" /></a><br><sub><b>Kiln</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535" width="100%" alt="Image from MCP for Unity" /></a><br><sub><b>MCP for Unity</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/nurikw3/kinoform"><img src="https://raw.githubusercontent.com/nurikw3/kinoform/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/docs/storyboard.png" width="100%" alt="Image from Kinoform" /></a><br><sub><b>Kinoform</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535" width="100%" alt="Image from MCP for Unity" /></a><br><sub><b>MCP for Unity</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/xikhar/pixelcore"><img src="https://raw.githubusercontent.com/xikhar/pixelcore/8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac/skills/pixelcore/assets/gallery/source/cave-village-warm-windows.png" width="100%" alt="Image from pixelcore" /></a><br><sub><b>pixelcore</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/wrong-nebula/sculta"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/9a2e4cae299dc2794b34b282cd5c72e62dec73b4/assets/readme_quad_views.png" width="100%" alt="Image from Sculta" /></a><br><sub><b>Sculta</b></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/8beeeaaat/touchdesigner-mcp"><img src="https://raw.githubusercontent.com/8beeeaaat/touchdesigner-mcp/4a9aa4e73e0f9c39faf8398cb8cf91e2a5b0e774/assets/particle_on_youtube.png" width="100%" alt="Image from TouchDesigner MCP" /></a><br><sub><b>TouchDesigner MCP</b></sub></td>
 </tr>
 </table>
@@ -483,6 +523,9 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 - **[Kiln](https://github.com/instruktlabs/kiln)** — Procedural asset engine exposed over MCP, CLI and SDK: agents write JavaScript geometry programs, get multi-view renders and structural checks, and export parametric GLB assets.<br>
   `MCP` `Three.js` `glTF` · MIT · [Scenes](https://kilnstudio.tools/scenes/) · [Skills](https://github.com/instruktlabs/kiln/tree/main/skills)
 
+- **[Kinoform](https://github.com/nurikw3/kinoform)** — Linter for three.js animations written by agents: it records all frames in Node, reports subjects that leave the shot, sink into objects or float, and can compute a corrected camera path.<br>
+  `Three.js` `Animation linting` `MCP` · MIT · [Demo](https://nurikw3.github.io/kinoform/) · [Benchmark](https://github.com/nurikw3/kinoform/blob/main/bench/README.md) · [Scene API](https://github.com/nurikw3/kinoform/blob/main/docs/scene-api.md) · Built with Claude Opus 5.6, per the repository history
+
 - **[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)** — Blender add-on and MCP server that lets agents run Python in a live Blender session, capture multi-view renders to check their work, and import library or generated assets.<br>
   `Blender` `MCP` `Python` · GPL-3.0 · [Demo video](https://www.youtube.com/watch?v=DqgKuLYUv00)
 
@@ -509,12 +552,16 @@ Same prompts across models, published outputs and a stated method for judging th
 
 <table>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/aryanvvemuri/cadbench"><img src="https://raw.githubusercontent.com/aryanvvemuri/cadbench/112d5b2402512ae33ed9a898277fd625f360f716/docs/useless_but_passed.png" width="100%" alt="Image from cadbench" /></a><br><sub><b>cadbench</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/dimitrismallis/CADTestBench"><img src="https://raw.githubusercontent.com/dimitrismallis/CADTestBench/a165711e35fc9f4f72e6bf50180b34c2cd2c016d/assets/CADTestBenchViewer.png" width="100%" alt="Image from CADTestBench" /></a><br><sub><b>CADTestBench</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/DominikKozak/FPS-AnimBench"><img src="https://raw.githubusercontent.com/DominikKozak/FPS-AnimBench/3fd36d64b31c336ed7d02e04cff0363bc7b840e6/demo_viewer/share.png" width="100%" alt="Image from FPS-AnimBench" /></a><br><sub><b>FPS-AnimBench</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/waynchi/gamedevbench"><img src="https://raw.githubusercontent.com/waynchi/gamedevbench/54589a477d6c1a15255707a861db6b01126797aa/assets/taxonomy-examples.png" width="100%" alt="Image from GameDevBench" /></a><br><sub><b>GameDevBench</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/thesylenus/compute-belief"><img src="https://raw.githubusercontent.com/thesylenus/compute-belief/49987cd50ac00aa21c92db47a0eeea23fb2776e2/media/previews/4_bees.webp" width="100%" alt="Image from Compute Belief" /></a><br><sub><b>Compute Belief</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/DominikKozak/FPS-AnimBench"><img src="https://raw.githubusercontent.com/DominikKozak/FPS-AnimBench/3fd36d64b31c336ed7d02e04cff0363bc7b840e6/demo_viewer/share.png" width="100%" alt="Image from FPS-AnimBench" /></a><br><sub><b>FPS-AnimBench</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/waynchi/gamedevbench"><img src="https://raw.githubusercontent.com/waynchi/gamedevbench/54589a477d6c1a15255707a861db6b01126797aa/assets/taxonomy-examples.png" width="100%" alt="Image from GameDevBench" /></a><br><sub><b>GameDevBench</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/nagi-studio/nagi-bench"><img src="https://bench.nagi.fun/og-1200.png?v=2026-10-19-3" width="100%" alt="Image from NAGI Bench" /></a><br><sub><b>NAGI Bench</b></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/vibeprevisbench/vibeprevisbench"><img src="https://raw.githubusercontent.com/vibeprevisbench/vibeprevisbench/ec8f54240f3842bb5265ef7864620639dbe4e1e4/assets/fig_stats_cards.png" width="100%" alt="Image from VibePrevisBench" /></a><br><sub><b>VibePrevisBench</b></sub></td>
 </tr>
 </table>
@@ -525,11 +572,17 @@ Same prompts across models, published outputs and a stated method for judging th
 - **[Agent Demos](https://github.com/RezAIT00/agent-demos)** — Archive of about a hundred creative-coding briefs, each given verbatim to agent and model combinations, keeping every output and video, the agent's notes and per-run metadata such as harness and effort.<br>
   `Three.js` `WebGPU` `Same-prompt comparison` · *No license* · [Gallery](https://rezait00.github.io/agent-demos/) · [Prompts](https://github.com/RezAIT00/agent-demos/tree/main/prompts) · Model and harness recorded per run
 
+- **[cadbench](https://github.com/aryanvvemuri/cadbench)** — Functional CAD tasks whose automatic checker is also put to the test: models first design honest parts, then try to pass with useless ones, and the twelve that got through are published.<br>
+  `CAD benchmark` `build123d` `Adversarial evaluation` · MIT · [Demo](https://aryanvvemuri.github.io/cadbench/) · [Task prompts](https://github.com/aryanvvemuri/cadbench/tree/main/tasks) · [Write-up](https://github.com/aryanvvemuri/cadbench/blob/main/PILOT.md) · Built with Claude Opus 5.6, per the repository history
+
 - **[CADTestBench](https://github.com/dimitrismallis/CADTestBench)** — Text-to-CAD benchmark that replaces shape-similarity metrics with executable B-rep tests per prompt, with versioned data, pinned CadQuery and published baseline generations.<br>
   `CadQuery` `B-rep` `Executable tests` · MIT · [Viewer](https://cadtestbench-viewer.vercel.app/) · [Dataset](https://huggingface.co/datasets/dimitrismallis/CADTestBench) · [Paper](https://arxiv.org/abs/2605.07807)
 
-- **[FPS-AnimBench](https://github.com/DominikKozak/FPS-AnimBench)** — Agents animate a first-person pistol rig in headless Blender; an offline grader scores mechanics, hand contact, clipping, joint limits and readability from per-frame geometry, after showing where vision-model judges passed faulty clips.<br>
-  `Blender Python` `Character animation` `Geometric grading` · MIT (code), CC0-1.0 (rig and scenes) · [Report](https://dominikkozak.github.io/FPS-AnimBench/) · [Methodology](https://github.com/DominikKozak/FPS-AnimBench/blob/HEAD/docs/METHODOLOGY.md) · [Tasks](https://github.com/DominikKozak/FPS-AnimBench/tree/HEAD/tasks)
+- **[Compute Belief](https://github.com/thesylenus/compute-belief)** — Preregistered study of 300 film plans: naming a stronger graphics card, with the real machine hidden, made one model plan heavier three.js scenes on all twenty briefs; unsupported predictions are reported.<br>
+  `Preregistered study` `Three.js` `Prompt effects` · MIT (code), CC BY 4.0 (data, text) · [Report](https://sylenus.com/compute-belief/) · [Protocol](https://github.com/thesylenus/compute-belief/blob/main/docs/PROTOCOL.md) · [Results](https://github.com/thesylenus/compute-belief/blob/main/docs/RESULTS.md) · Built with Claude Opus 5.6, per the repository history
+
+- **[FPS-AnimBench](https://github.com/DominikKozak/FPS-AnimBench)** — Agents animate a first-person pistol rig in headless Blender over eight tasks, three kept private; an offline grader measures grip, clipping and mechanics in every frame, and blind votes decide 60 percent of the ranking.<br>
+  `Blender Python` `Character animation` `Geometric grading` · MIT (code), CC BY 4.0 (rig, scenes, animations) · [Report](https://dominikkozak.github.io/FPS-AnimBench/) · [Methodology](https://github.com/DominikKozak/FPS-AnimBench/blob/HEAD/docs/METHODOLOGY.md) · [Tasks](https://github.com/DominikKozak/FPS-AnimBench/tree/HEAD/tasks)
 
 - **[Frontier3DBench](https://github.com/Einsia/Frontier3D)** — 145 tasks scoring coding agents that script Blender objects and scenes or build interactive Unreal Engine levels, with a generation harness, judge-based evaluation and weighted scoring.<br>
   `Blender` `Unreal Engine` `Agent evaluation` · Apache-2.0 · [Site](https://lab.einsia.ai/frontier3dbench) · [Scoring](https://github.com/Einsia/Frontier3D/blob/HEAD/docs/en/scoring.md) · [Paper](https://arxiv.org/abs/2611.09017)
@@ -540,8 +593,8 @@ Same prompts across models, published outputs and a stated method for judging th
 - **[Hide and Seek: three AI models hide a key from each other](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek)** — Three models each build a 3D room meant to hide a key from AI agents but not from people, then search each other's rooms; frozen briefs, event logs, reports and a referee's verdict are published.<br>
   `three.js` `Browser agents` `Human baseline` · *No license* · [Play the rooms](https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/) · [Briefs](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/tree/HEAD/briefs) · [Run notes](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/blob/HEAD/notes.md) · Model, tool and effort stated per run
 
-- **[How GPS Works (Hvordan GPS virker)](https://github.com/Citaborg/how-does-gps-work)** — Thirteen models build an animated Norwegian explainer about GPS from one verbatim prompt; every output ships with redacted session logs, timings, token costs and analysis.<br>
-  `Three.js` `WebGL` `Same-prompt comparison` · MIT (plus third-party notices) · [Results](https://www.bredland.no/gps/) · [Prompt](https://github.com/Citaborg/how-does-gps-work/blob/main/USER_PROMPTS.md) · [Session evidence](https://github.com/Citaborg/how-does-gps-work/blob/main/docs/SESSION_EVIDENCE.md)
+- **[How GPS Works (Hvordan GPS virker)](https://github.com/Citaborg/how-does-gps-work)** — Fifteen models build an animated Norwegian explainer about GPS from one verbatim prompt; every output ships with redacted session logs, timings, token costs and analysis.<br>
+  `Three.js` `WebGL` `Same-prompt comparison` · MIT (code), CC BY 4.0 (prompt, page text) · [Results](https://www.bredland.no/gps/) · [Prompt](https://github.com/Citaborg/how-does-gps-work/blob/main/USER_PROMPTS.md) · [Session evidence](https://github.com/Citaborg/how-does-gps-work/blob/main/docs/SESSION_EVIDENCE.md)
 
 - **[NAGI Bench](https://github.com/nagi-studio/nagi-bench)** — Fixed creative-coding tasks (voxel world, mechanical watch, shooter, physics explainer film, SVG drawing) run verbatim across model, harness and effort combinations, with blind pairwise voting.<br>
   `Three.js` `SVG` `Blind voting` · MIT · [Site](https://bench.nagi.fun/) · [Cases and prompts](https://github.com/nagi-studio/nagi-bench/blob/main/cases.json)
