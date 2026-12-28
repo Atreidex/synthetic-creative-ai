@@ -6,11 +6,13 @@
 
 A curated index of projects where AI agents meet creative engineering: renderers, games, simulations, 3D pipelines, code-driven film and the tools behind them.
 
+**[Explore it at syntheticcreative.dev](https://syntheticcreative.dev/en/)**: the same index as an interactive site, in English and Spanish, with filters by type, technology and what opens in the browser.
+
 Every entry links to its original source and says, in our own words, what was built and how it works. Model attributions are reported as the authors state them, and licenses as they are published. The goal is not the largest collection on GitHub but one where each link teaches something you can study, reproduce or extend.
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>114 projects, each checked against its original source between 2026-12-17 and 2026-12-28. Nothing listed has been run or reproduced by the maintainers yet.</sub>
+<sub>114 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 41 interactive demos were opened once in a browser on 2026-12-27, and 39 loaded. No author's claim has been reproduced.</sub>
 
 ## Editorial philosophy
 
@@ -679,6 +681,7 @@ The curated index, the original descriptions and the research records in this re
 The dedication covers only original material in this repository. It does not cover:
 
 - the brand assets in [`assets/branding/`](assets/branding/), which remain all rights reserved by the project owner;
+- the website at [syntheticcreative.dev](https://syntheticcreative.dev/en/), whose design, code and 3D pieces remain all rights reserved. The descriptions and data it shows are covered by the dedication;
 - the short quotations from third-party sources kept as evidence in `research/candidates.jsonl`, which belong to their authors;
 - the project images shown in this README, which are linked from each project rather than stored here and belong to their authors;
 - the linked projects, each governed by its own license. Entries marked *No license* are publicly viewable but not open source; reusing them requires the author's permission.
