@@ -12,7 +12,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>114 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 41 interactive demos were opened once in a browser on 2026-12-27, and 39 loaded. No author's claim has been reproduced.</sub>
+<sub>118 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 41 interactive demos listed by 2026-12-27 were opened once in a browser that day, and 39 loaded. No author's claim has been reproduced.</sub>
 
 ## Editorial philosophy
 
@@ -112,6 +112,34 @@ An agent skill for procedural GLSL: a GPU-tested function library (signed distan
 <b><a href="https://github.com/witnesstodark/broken-sky">World of Oldcraft: The Broken Sky</a></b><br>
 A small online RPG in Unreal Engine 5.9, with 37 quests, six races, a dedicated multiplayer server and simulated adventurers, built by coding agents working mostly alone and reviewed through play. The repository publishes the original brief, a build-by-build history and the token budget behind each phase.<br>
 <sub><code>Unreal Engine</code> <code>C++</code> <code>Multiplayer</code> · MIT (code), CC BY 4.0 (art) · <a href="https://witnesstodark.itch.io/the-broken-sky">Play</a> · <a href="https://github.com/witnesstodark/broken-sky/blob/HEAD/wiki/pages/brief.html">Brief</a> · <a href="https://github.com/witnesstodark/broken-sky/blob/HEAD/docs/HISTORY.md">History</a> · <a href="https://youtu.be/q_KPwp2OXBM">Video</a> · Built with Claude Fable 5.2 and Opus 5.5, reviewed by GPT-6.2 Astra, per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/drcollect/bike-lisbon"><img src="https://raw.githubusercontent.com/drcollect/bike-lisbon/fb90549aa2f5b703eea88e360f9db6485a3380e3/docs/centre.jpg" width="100%" alt="Image from Bike Lisbon" /></a><br>
+<b><a href="https://github.com/drcollect/bike-lisbon">Bike Lisbon</a></b><br>
+Browser cycling through two districts of Lisbon rebuilt from OpenStreetMap, Overture Maps and a national laser height survey, with custom bike physics, traffic lights, weather and a race against a simulated tram. The four prompts, data pipeline, robot-rider tests and a table of costly mistakes are published, so the method can be repeated for another city.<br>
+<sub><code>three.js</code> <code>Geodata pipeline</code> <code>Robot playtests</code> · MIT (code), ODbL-1.0 (map data) · <a href="https://drcollect.github.io/bike-lisbon/">Play</a> · <a href="https://github.com/drcollect/bike-lisbon/blob/HEAD/RECIPE.md">Prompts and recipe</a> · Built with Claude Opus 5.6 in Claude Code, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nuttallp/antikythera"><img src="https://raw.githubusercontent.com/nuttallp/antikythera/71660e50175ddad2dc16cf8c3cefe86d98734a65/docs/img/film_still.jpg" width="100%" alt="Image from The Antikythera mechanism, working" /></a><br>
+<b><a href="https://github.com/nuttallp/antikythera">The Antikythera mechanism, working</a></b><br>
+A working model of the Antikythera mechanism generated from one specification of 69 gears: browser simulator, code-rendered film and a printable kit with STL, 3MF and STEP parts. Scripts check tooth meshing, eclipse marks, collisions, assembly order and gear strength, and the documentation separates surviving bronze from published reconstructions and its own choices.<br>
+<sub><code>Python CAD</code> <code>3D printing</code> <code>Three.js</code> · MIT (code), CC BY 4.0 (media and CAD) · <a href="https://nuttallp.github.io/antikythera/simulator.html">Simulator</a> · <a href="https://github.com/nuttallp/antikythera/blob/main/docs/verification.md">Checks</a> · <a href="https://github.com/nuttallp/antikythera/blob/main/docs/assembly.md">Assembly guide</a> · Built with Claude Opus 5.6, per the author</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ezjones/cab-9-chase"><img src="https://raw.githubusercontent.com/ezjones/cab-9-chase/212e82f7d5e977be9d5f8e63448a9afc8f091fcf/docs/hero.jpg" width="100%" alt="Image from Cab 9 Chase" /></a><br>
+<b><a href="https://github.com/ezjones/cab-9-chase">Cab 9 Chase</a></b><br>
+A 37.5-second film rendered by its own C++ and Vulkan path tracer: hardware ray queries, resampled light selection over tens of thousands of lamps, procedural materials and motion blur from rebuilding the scene 64 times per frame. The README keeps the prompts, the drafts they produced and a driver crash that moved denoising to the CPU.<br>
+<sub><code>C++</code> <code>Vulkan</code> <code>Path tracing</code> · MIT · <a href="https://github.com/ezjones/cab-9-chase/releases/latest">Film</a> · <a href="https://github.com/ezjones/cab-9-chase#how-it-was-made">Prompts and iterations</a> · Built with Claude Opus 5.6 in Claude Code, per the author</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/emollick/yeoldetransformer"><img src="https://raw.githubusercontent.com/emollick/yeoldetransformer/bc850126cacac1793f3e0bc29d1ae1630a61c195/site/og.jpg" width="100%" alt="Image from Ye Olde Transformer: The Answering Machine" /></a><br>
+<b><a href="https://github.com/emollick/yeoldetransformer">Ye Olde Transformer: The Answering Machine</a></b><br>
+A 24-word, one-layer language model turned into a virtual brass machine: one kinematic description drives a Blender film and a three.js page, so an answer can be followed through cams, cords and tablets. An audit recomputes answers from the drawn geometry, training can be repeated, and the README lists which motions are staged and which forces are ignored.<br>
+<sub><code>Blender Python</code> <code>three.js</code> <code>Kinematics</code> · MIT · <a href="https://the-answering-machine.netlify.app">Interactive page</a> · <a href="https://github.com/emollick/yeoldetransformer/blob/HEAD/am/SPEC.md">Specification</a> · <a href="https://github.com/emollick/yeoldetransformer/tree/HEAD/am/rev">Audit</a> · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">Write-up</a> · Built with Claude Opus 5.6, per the author</sub>
 </td>
 </tr>
 <tr>
