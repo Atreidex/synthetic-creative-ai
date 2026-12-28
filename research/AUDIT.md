@@ -48,7 +48,11 @@ The same day, four projects chosen as featured in the second round were publishe
 
 ### Demos opened in a browser
 
-With the maintainer's permission, the interactive demos that run in a web page were each opened once in a desktop Chromium browser, without signing in or playing through: 41 on 2026-12-27 and, on 2026-12-28, those of Bike Lisbon, The Antikythera mechanism and Ye Olde Transformer. Of the 44, 42 loaded. Two could not be confirmed: the page of Atlantis opened, but its city lost the graphics device twice on integrated graphics; and LAAS (ExpoRush) showed its menu behind an error caused by the test browser, which blocks service workers.
+Of the 118 published entries, 93 record a demo address. They were sorted by reading link labels and descriptions: 44 lead to something to play or operate in the page, 7 to a video, 8 to a download and 34 to another web page, such as a gallery, a report or a project site. With the maintainer's permission, the 44 were each opened once, without signing in or playing through: 41 on 2026-12-27 and, on 2026-12-28, those of Bike Lisbon, The Antikythera mechanism and Ye Olde Transformer. The browser was a desktop Chromium on a computer with integrated graphics; its version was not recorded. Of the 44, 42 loaded. Two could not be confirmed: the page of Atlantis opened, but its city lost the graphics device twice on integrated graphics; and LAAS (ExpoRush) showed its menu behind an error caused by the test browser, which blocks service workers.
+
+The 44: ANA; Atlantis; Babbage's Difference Engine No. 2; Backroad Rally; Barro; Battle Drones; Bike Lisbon; By Taking Away; cadbench; CADAM; Calibre 5.6; CityMaker; Driftwing; Echo Beam; Hide and Seek; Imago; INSTAR; Instruments; Interleaved Interfaces; Kinoform; LAAS (ExpoRush); Lamplit; LangCore Live2D Studio; Last Light Arcade; Murmuration Simulator; Normal Service; Nothing but NAND; OpenEngineering; OpenShanshui; Quake-SRP; rreusser.github.io notebooks; Sedon; Somnium; Stand Further Back; SUPRA; The Antikythera mechanism; The County; The Rain Knows; TreeGen Studio; Web Ocean; World Orogen; Ye Olde Transformer; YouTube to Guitar Tabs; 天宫 · The Celestial Palace.
+
+The 34 other web pages were not opened in this test, and some may also be interactive, such as those of ForgeAX Engine, AHA-3D, Codex and Blender, Scene2Sim and CADTestBench.
 
 This says that a demo starts, not that its author's claims hold. Nothing was installed or built, and no entry is marked REPRODUCED.
 
@@ -177,7 +181,7 @@ Published entries by license, as detected by GitHub: MIT 74, Apache-2.0 16, AGPL
 
 ## Verification limitations
 
-- Static inspection, plus opening the interactive demos once in a browser. No project was built or run from its source, so no entry is REPRODUCED.
+- Static inspection, plus opening 44 interactive demos once in a browser. No project was built or run from its source, so no entry is REPRODUCED.
 - Model attributions are the authors' statements, or commit metadata, and were not independently confirmed.
 - Social-media posts were not fetched; claims that exist only there are treated as unverified.
 - Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26, the 4 links of the entry added on 2026-12-27 and the 34 links of the 7 entries added on 2026-12-28. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
