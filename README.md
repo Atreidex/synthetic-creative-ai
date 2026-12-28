@@ -12,7 +12,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>118 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 41 interactive demos listed by 2026-12-27 were opened once in a browser that day, and 39 loaded. No author's claim has been reproduced.</sub>
+<sub>118 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 44 interactive demos were opened once in a browser on 2026-12-27 and 2026-12-28, and 42 loaded. No author's claim has been reproduced.</sub>
 
 ## Editorial philosophy
 
