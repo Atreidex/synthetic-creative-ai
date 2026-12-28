@@ -12,7 +12,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>118 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 44 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 42 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+<sub>119 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 44 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 42 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
 
 ## Editorial philosophy
 
@@ -421,6 +421,9 @@ Films, animation and sound produced from code, and the tools that render them.
 
 - **[bide](https://github.com/ChetasLua/bide)** — Film of Danny Boy sung by a vocal tract simulated in standard-library Python, backed by modeled harp, strings and whistle, and redrawn live in WebGL2 as pastel and pencil inside one HTML file.<br>
   `Vocal-tract synthesis` `Python` `WebGL2` · MIT · [Film (HTML)](https://github.com/ChetasLua/bide/blob/main/dist/bide.html) · [Voice source](https://github.com/ChetasLua/bide/tree/main/voice) · Built with Claude Opus 5.5, per the author
+
+- **[Bloodshot](https://github.com/anomalyco/bloodshot)** — Film engine in the Blood language: shots are pure functions of time, drawn in 2D or path-traced 3D with synthesized sound; an agent skill guides authoring and CPU checks catch defects before rendering.<br>
+  `Path tracing` `Motion graphics` `Agent Skills` · MIT · [Example films](https://github.com/anomalyco/bloodshot/blob/HEAD/docs/films.md) · [Skill](https://github.com/anomalyco/bloodshot/blob/HEAD/skills/bloodshot/SKILL.md) · [Architecture](https://github.com/anomalyco/bloodshot/blob/HEAD/ARCHITECTURE.md)
 
 - **[C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles)** — 630 six-second C++ 3D style studies and 15 longer films, each with source and a look recipe, plus an agent skill that adapts a chosen style to a new story.<br>
   `C++` `Metal` `Agent Skills` · MIT · [Gallery](https://cpp-3d-styles.petergostev.chatgpt.site/) · [Skill](https://github.com/petergpt/cpp-3d-styles/blob/main/skills/code-to-video-cpp/SKILL.md)
