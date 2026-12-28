@@ -10,7 +10,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>111 projects, each checked against its original source between 2026-12-17 and 2026-12-27. Nothing listed has been run or reproduced by the maintainers yet.</sub>
+<sub>114 projects, each checked against its original source between 2026-12-17 and 2026-12-28. Nothing listed has been run or reproduced by the maintainers yet.</sub>
 
 ## Editorial philosophy
 
@@ -200,19 +200,20 @@ Renderers, engines and shader collections written with or for coding agents.
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/bps2414/ana-4d"><img src="https://raw.githubusercontent.com/bps2414/ana-4d/0512183ed7cd3b47d0b156954ecf0056b3d1db65/docs/img/parede-dobrada.jpg" width="100%" alt="Image from ANA" /></a><br><sub><b>ANA</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/guanting112/buncho-garden-screensaver"><img src="https://raw.githubusercontent.com/guanting112/buncho-garden-screensaver/ffdff92b4d672bc421f2e313978eec6bf732eb2b/docs/moss.jpg" width="100%" alt="Image from Buncho Garden" /></a><br><sub><b>Buncho Garden</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/gokayfem/glsl-studies"><img src="https://github.com/gokayfem/glsl-studies/releases/download/readme-previews-v1/mechanical-02.webp" width="100%" alt="Image from GLSL Studies" /></a><br><sub><b>GLSL Studies</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/ForgeAX/forgeax-engine"><img src="https://forgeax.github.io/assets/games/covers/tiangong-warframe.jpg" width="100%" alt="Image from ForgeAX Engine" /></a><br><sub><b>ForgeAX Engine</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/gokayfem/glsl-studies"><img src="https://github.com/gokayfem/glsl-studies/releases/download/readme-previews-v1/mechanical-02.webp" width="100%" alt="Image from GLSL Studies" /></a><br><sub><b>GLSL Studies</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/jakildev/IrredenEngine"><img src="https://raw.githubusercontent.com/jakildev/IrredenEngine/c0457ccf5739ce1eca6732bed5424e8699e01bb1/docs/images/irriden_engine_baner.png" width="100%" alt="Image from Irreden Engine" /></a><br><sub><b>Irreden Engine</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/locke-explorations/lamplit"><img src="https://raw.githubusercontent.com/locke-explorations/lamplit/49c17e95dc2d24d6bf9cdf1432dc7707018f06b1/media/lakeside-walk-still.webp" width="100%" alt="Image from Lamplit" /></a><br><sub><b>Lamplit</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/goodside/pelican-20k"><img src="https://raw.githubusercontent.com/goodside/pelican-20k/efb19dc46529e625e827fd2cb8d22bd54096bb49/docs/preview.jpg" width="100%" alt="Image from Pelican on a bicycle, in 20KB" /></a><br><sub><b>Pelican on a bicycle, in 20KB</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/goodside/pelican-20k"><img src="https://raw.githubusercontent.com/goodside/pelican-20k/efb19dc46529e625e827fd2cb8d22bd54096bb49/docs/preview.jpg" width="100%" alt="Image from Pelican on a bicycle, in 20KB" /></a><br><sub><b>Pelican on a bicycle, in 20KB</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/ukslim/the-rain-knows"><img src="https://raw.githubusercontent.com/ukslim/the-rain-knows/7ce8ad46c98b74d16d5142116c65197948b8feea/public/share.jpg" width="100%" alt="Image from The Rain Knows" /></a><br><sub><b>The Rain Knows</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/meshy-dev/ThreeRT"><img src="https://raw.githubusercontent.com/meshy-dev/ThreeRT/055fd112000c23a1e5ea59f52f7a0dcab470ff7f/site/media/bistro/hero-three.webp" width="100%" alt="Image from ThreeRT" /></a><br><sub><b>ThreeRT</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/sergioffpc/umbra"><img src="https://raw.githubusercontent.com/sergioffpc/umbra/c7d1dcb4ffec02b42f5438d89711180e9767ae2e/docs/images/showcase.png" width="100%" alt="Image from Umbra" /></a><br><sub><b>Umbra</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/sergioffpc/umbra"><img src="https://raw.githubusercontent.com/sergioffpc/umbra/c7d1dcb4ffec02b42f5438d89711180e9767ae2e/docs/images/showcase.png" width="100%" alt="Image from Umbra" /></a><br><sub><b>Umbra</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/voyager-so/vork"><img src="https://repository-images.githubusercontent.com/1447586025/c7dc900b-e055-48b4-868b-d204b7fe09a3" width="100%" alt="Image from vork" /></a><br><sub><b>vork</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Noniv/web-ocean"><img src="https://raw.githubusercontent.com/Noniv/web-ocean/a07c7fd522ef0a897601c114f927a49d93d95520/docs/front.jpg" width="100%" alt="Image from Web Ocean" /></a><br><sub><b>Web Ocean</b></sub></td>
 </tr>
@@ -223,6 +224,9 @@ Renderers, engines and shader collections written with or for coding agents.
 
 - **[Buncho Garden](https://github.com/guanting112/buncho-garden-screensaver)** — Four Java sparrows wander through Japanese gardens on an idle Mac: a Metal path tracer bakes each setting, feathers are culled and drawn individually in real time, and a wave-equation solver moves the water.<br>
   `Swift` `Metal` `Path tracing` · MIT · [Builds](https://github.com/guanting112/buncho-garden-screensaver/releases/latest) · [How it works](https://github.com/guanting112/buncho-garden-screensaver#how-it-works) · Code written with Claude Opus 5.6, per the author
+
+- **[ForgeAX Engine](https://github.com/ForgeAX/forgeax-engine)** — TypeScript engine for 3D games written by agents: WebGPU rendering, ECS, Rapier physics and assets generated in code, run through a JSON command line with live inspection, replayable frame captures and project skills.<br>
+  `WebGPU` `TypeScript` `ECS` · Apache-2.0 (code), sample assets under mixed terms · [Games](https://forgeax.github.io/showcase/) · [Skills](https://github.com/ForgeAX/forgeax-engine/tree/HEAD/skills) · [Principles](https://github.com/ForgeAX/forgeax-engine/blob/HEAD/PRINCIPLES.md)
 
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** — 653 procedural GLSL ES 3.00 studies in 44 collections (materials, fur, terrain, fluids, optics), plus the 347 Shader Skills showcases, with recorded methods and sources and glslang and WebGL validation.<br>
   `GLSL` `WebGL2` `Raymarching` · MIT · [Agent workflow](https://github.com/gokayfem/glsl-studies/blob/HEAD/AGENTS.md) · Agent workflow documented; model not named
@@ -362,24 +366,28 @@ Films, animation and sound produced from code, and the tools that render them.
 
 <table>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/bangtutorial/bang-motion"><img src="https://raw.githubusercontent.com/bangtutorial/bang-motion/2383b228dca8497b6d046f7c215ceeb969b79c8a/docs/gallery/hero.jpg" width="100%" alt="Image from Bang Motion" /></a><br><sub><b>Bang Motion</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/ChetasLua/bide"><img src="https://raw.githubusercontent.com/ChetasLua/bide/d581a308b9ff88f1ce58b03de5167c1c658ad671/docs/s3.jpg" width="100%" alt="Image from bide" /></a><br><sub><b>bide</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/petergpt/cpp-3d-styles"><img src="https://raw.githubusercontent.com/petergpt/cpp-3d-styles/21d98c164488e72c8a36d21b4824247d39ea9118/films/sora-in-cpp/shots/coffee/frame.jpg" width="100%" alt="Image from C++ 3D Styles" /></a><br><sub><b>C++ 3D Styles</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/showlab/Code2Video"><img src="https://raw.githubusercontent.com/showlab/Code2Video/637509294e936b231d220bb555cf74eeedcb9dfd/assets/videos/veo/Hanoi.gif" width="100%" alt="Image from Code2Video" /></a><br><sub><b>Code2Video</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/showlab/Code2Video"><img src="https://raw.githubusercontent.com/showlab/Code2Video/637509294e936b231d220bb555cf74eeedcb9dfd/assets/videos/veo/Hanoi.gif" width="100%" alt="Image from Code2Video" /></a><br><sub><b>Code2Video</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/kajisho5/ffmpeg-skill"><img src="https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/0fb5316d31e568f06b5c96856d1f892d503e3449/brand/social-preview.jpg" width="100%" alt="Image from ffmpeg-skill" /></a><br><sub><b>ffmpeg-skill</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Meenic/firing-order"><img src="https://raw.githubusercontent.com/Meenic/firing-order/3fca86de542cb09463357f49e6f981f1e308d6f1/media/screenshot.png" width="100%" alt="Image from Firing Order" /></a><br><sub><b>Firing Order</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/heygen-com/hyperframes"><img src="https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375" width="100%" alt="Image from HyperFrames" /></a><br><sub><b>HyperFrames</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/heygen-com/hyperframes"><img src="https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375" width="100%" alt="Image from HyperFrames" /></a><br><sub><b>HyperFrames</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/OpenMontageInc/OpenMontage"><img src="https://repository-images.githubusercontent.com/1195360525/9b7633b4-c132-44c4-ad39-656c70b89d55" width="100%" alt="Image from OpenMontage" /></a><br><sub><b>OpenMontage</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/flowith-ai/remake-everything"><img src="https://raw.githubusercontent.com/flowith-ai/remake-everything/893710ab55d89f3301dca854f3911b9b59c3a705/docs/media/wall.webp" width="100%" alt="Image from Remake Everything" /></a><br><sub><b>Remake Everything</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/anstapnever/snow-globe"><img src="https://raw.githubusercontent.com/anstapnever/snow-globe/941f15439b6ca7e5333f7a355eca8f0dd87a05b8/docs/stills/poster.jpg" width="100%" alt="Image from Snow Globe" /></a><br><sub><b>Snow Globe</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/anstapnever/snow-globe"><img src="https://raw.githubusercontent.com/anstapnever/snow-globe/941f15439b6ca7e5333f7a355eca8f0dd87a05b8/docs/stills/poster.jpg" width="100%" alt="Image from Snow Globe" /></a><br><sub><b>Snow Globe</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/dososo/tiangong"><img src="https://raw.githubusercontent.com/dososo/tiangong/367670fa0e1101d1d123679d2f4308ec5c1d365d/media/cover.jpg" width="100%" alt="Image from 天宫 · The Celestial Palace" /></a><br><sub><b>天宫 · The Celestial Palace</b></sub></td>
 </tr>
 </table>
+
+- **[Bang Motion](https://github.com/bangtutorial/bang-motion)** — Agent skill, written in Indonesian, for browser motion graphics: rules the agent checks in its own code to avoid slide-like scenes, twelve HTML starters, synthesized sound effects and frame-by-frame export.<br>
+  `Agent Skills` `GSAP` `Canvas 2D` · MIT · [Skill](https://github.com/bangtutorial/bang-motion/blob/HEAD/SKILL.md) · [Slide-avoidance rules](https://github.com/bangtutorial/bang-motion/blob/HEAD/references/anti-ppt.md) · [Starters](https://github.com/bangtutorial/bang-motion/tree/HEAD/assets)
 
 - **[bide](https://github.com/ChetasLua/bide)** — Film of Danny Boy sung by a vocal tract simulated in standard-library Python, backed by modeled harp, strings and whistle, and redrawn live in WebGL2 as pastel and pencil inside one HTML file.<br>
   `Vocal-tract synthesis` `Python` `WebGL2` · MIT · [Film (HTML)](https://github.com/ChetasLua/bide/blob/main/dist/bide.html) · [Voice source](https://github.com/ChetasLua/bide/tree/main/voice) · Built with Claude Opus 5.5, per the author
@@ -485,10 +493,11 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/nurikw3/kinoform"><img src="https://raw.githubusercontent.com/nurikw3/kinoform/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/docs/storyboard.png" width="100%" alt="Image from Kinoform" /></a><br><sub><b>Kinoform</b></sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/ersingvn/ludra"><img src="https://raw.githubusercontent.com/ersingvn/ludra/2787bb9ab458e0b82291f348563fce2b6a643604/docs/media/crystal-grove.png" width="100%" alt="Image from Ludra" /></a><br><sub><b>Ludra</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535" width="100%" alt="Image from MCP for Unity" /></a><br><sub><b>MCP for Unity</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/xikhar/pixelcore"><img src="https://raw.githubusercontent.com/xikhar/pixelcore/8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac/skills/pixelcore/assets/gallery/source/cave-village-warm-windows.png" width="100%" alt="Image from pixelcore" /></a><br><sub><b>pixelcore</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/xikhar/pixelcore"><img src="https://raw.githubusercontent.com/xikhar/pixelcore/8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac/skills/pixelcore/assets/gallery/source/cave-village-warm-windows.png" width="100%" alt="Image from pixelcore" /></a><br><sub><b>pixelcore</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/wrong-nebula/sculta"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/9a2e4cae299dc2794b34b282cd5c72e62dec73b4/assets/readme_quad_views.png" width="100%" alt="Image from Sculta" /></a><br><sub><b>Sculta</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/8beeeaaat/touchdesigner-mcp"><img src="https://raw.githubusercontent.com/8beeeaaat/touchdesigner-mcp/4a9aa4e73e0f9c39faf8398cb8cf91e2a5b0e774/assets/particle_on_youtube.png" width="100%" alt="Image from TouchDesigner MCP" /></a><br><sub><b>TouchDesigner MCP</b></sub></td>
 </tr>
@@ -529,6 +538,9 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 
 - **[Kinoform](https://github.com/nurikw3/kinoform)** — Linter for three.js animations written by agents: it records all frames in Node, reports subjects that leave the shot, sink into objects or float, and can compute a corrected camera path.<br>
   `Three.js` `Animation linting` `MCP` · MIT · [Demo](https://nurikw3.github.io/kinoform/) · [Benchmark](https://github.com/nurikw3/kinoform/blob/main/bench/README.md) · [Scene API](https://github.com/nurikw3/kinoform/blob/main/docs/scene-api.md) · Built with Claude Opus 5.6, per the repository history
+
+- **[Ludra](https://github.com/ersingvn/ludra)** — Game engine for coding agents: scenes are JSON, scripts TypeScript, and a deterministic headless simulation lets them play, screenshot and test a game, search for a winning route and fuzz for crashes or softlocks.<br>
+  `TypeScript` `Headless playtesting` `Agent Skills` · MIT · [Skill](https://github.com/ersingvn/ludra/blob/HEAD/plugins/ludra/skills/make-games/SKILL.md) · [Example games](https://github.com/ersingvn/ludra/tree/HEAD/examples) · [Architecture](https://github.com/ersingvn/ludra/blob/HEAD/docs/ARCHITECTURE.md) · Most commits co-authored by Claude Opus 5.5, per the repository history
 
 - **[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)** — Blender add-on and MCP server that lets agents run Python in a live Blender session, capture multi-view renders to check their work, and import library or generated assets.<br>
   `Blender` `MCP` `Python` · GPL-3.0 · [Demo video](https://www.youtube.com/watch?v=DqgKuLYUv00)
