@@ -10,7 +10,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>110 projects, each checked against its original source between 2026-12-17 and 2026-12-26. Nothing listed has been run or reproduced by the maintainers yet.</sub>
+<sub>111 projects, each checked against its original source between 2026-12-17 and 2026-12-27. Nothing listed has been run or reproduced by the maintainers yet.</sub>
 
 ## Editorial philosophy
 
@@ -474,27 +474,31 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 
 <table>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/0x0funky/agent-sprite-forge"><img src="https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/6b4e565a14712af701d94acd13cdbbeb1633d14a/src/pixel-v07/cast.gif" width="100%" alt="Image from Agent Sprite Forge" /></a><br><sub><b>Agent Sprite Forge</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Kanji-Miyatani/code-painter"><img src="https://raw.githubusercontent.com/Kanji-Miyatani/code-painter/7be863537db1a47aaaf7aafe515ce4ad6a538eeb/examples/woodblock_moon.webp" width="100%" alt="Image from code-painter" /></a><br><sub><b>code-painter</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/samuelgursky/davinci-resolve-mcp"><img src="https://raw.githubusercontent.com/samuelgursky/davinci-resolve-mcp/0b150f773b4edbbf5e9944a76c6fc0c430107828/docs/images/control-panel/01-overview.png" width="100%" alt="Image from DaVinci Resolve MCP Server" /></a><br><sub><b>DaVinci Resolve MCP Server</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/healkeiser/fxhoudinimcp"><img src="https://repository-images.githubusercontent.com/1164114452/a00da9a8-bbc4-4861-b32a-f19e860fc249" width="100%" alt="Image from fxhoudinimcp" /></a><br><sub><b>fxhoudinimcp</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/healkeiser/fxhoudinimcp"><img src="https://repository-images.githubusercontent.com/1164114452/a00da9a8-bbc4-4861-b32a-f19e860fc249" width="100%" alt="Image from fxhoudinimcp" /></a><br><sub><b>fxhoudinimcp</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/bdhmin/interleaved-interfaces"><img src="https://raw.githubusercontent.com/bdhmin/interleaved-interfaces/ae50a532e68ab61473844586c45fa01eaeb3d476/docs/mortgage.gif" width="100%" alt="Image from Interleaved Interfaces" /></a><br><sub><b>Interleaved Interfaces</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/instruktlabs/kiln"><img src="https://raw.githubusercontent.com/instruktlabs/kiln/abc397e776836998be8747401dd9596fc2cdc548/site/src/assets/live-games/sheepdog-sim.webp" width="100%" alt="Image from Kiln" /></a><br><sub><b>Kiln</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/nurikw3/kinoform"><img src="https://raw.githubusercontent.com/nurikw3/kinoform/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/docs/storyboard.png" width="100%" alt="Image from Kinoform" /></a><br><sub><b>Kinoform</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/nurikw3/kinoform"><img src="https://raw.githubusercontent.com/nurikw3/kinoform/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/docs/storyboard.png" width="100%" alt="Image from Kinoform" /></a><br><sub><b>Kinoform</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535" width="100%" alt="Image from MCP for Unity" /></a><br><sub><b>MCP for Unity</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/xikhar/pixelcore"><img src="https://raw.githubusercontent.com/xikhar/pixelcore/8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac/skills/pixelcore/assets/gallery/source/cave-village-warm-windows.png" width="100%" alt="Image from pixelcore" /></a><br><sub><b>pixelcore</b></sub></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/wrong-nebula/sculta"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/9a2e4cae299dc2794b34b282cd5c72e62dec73b4/assets/readme_quad_views.png" width="100%" alt="Image from Sculta" /></a><br><sub><b>Sculta</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/wrong-nebula/sculta"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/9a2e4cae299dc2794b34b282cd5c72e62dec73b4/assets/readme_quad_views.png" width="100%" alt="Image from Sculta" /></a><br><sub><b>Sculta</b></sub></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/8beeeaaat/touchdesigner-mcp"><img src="https://raw.githubusercontent.com/8beeeaaat/touchdesigner-mcp/4a9aa4e73e0f9c39faf8398cb8cf91e2a5b0e774/assets/particle_on_youtube.png" width="100%" alt="Image from TouchDesigner MCP" /></a><br><sub><b>TouchDesigner MCP</b></sub></td>
 </tr>
 </table>
 
 - **[3DCodeVerse](https://github.com/gaoypeng/3dcodeverse)** — Research plugin that has coding agents write 3D objects and scenes as code (Blender, three.js, CadQuery, GLSL, URDF), with measure-render-gate tools, a judge subagent, training data and evals.<br>
   `Agent Skills` `Blender Python` `CadQuery` · Apache-2.0 · [Site](https://3dcodeverse.com) · [Harness](https://github.com/gaoypeng/3dcodeverse/blob/HEAD/harness/README.md) · [Paper](https://arxiv.org/abs/2610.22341)
+
+- **[Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills for 2D game art: image models paint characters, moves and maps, then Python tools fix pixel grid, palette and timing before export to Aseprite, Godot, Tiled or LDtk.<br>
+  `Agent Skills` `Sprites` `Python` · MIT · [Prompts](https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/docs/prompts.md) · [Known limitations](https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/docs/known-limitations.md) · Commits co-authored by Claude Opus 5.5, per the repository history
 
 - **[Blender Agent Skills](https://github.com/EL4CTEO/blender-skills)** — 28 agent skills and 45 headless Blender Python tools for modeling, materials, rigging, animation, rendering and export, each returning JSON checks, with a published with-and-without comparison.<br>
   `Blender Python` `Agent Skills` `Verification` · MIT · [Comparison](https://el4cteo.github.io/blender-skills/comparison/) · [Comparison protocol](https://github.com/EL4CTEO/blender-skills/blob/main/docs/comparison/protocol/README.md)
