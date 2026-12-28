@@ -48,11 +48,13 @@ The same day, four projects chosen as featured in the second round were publishe
 
 One more project, Bloodshot, was suggested by the maintainer and reviewed on its own that day: README, file tree, license, third-party notices, agent rules, changelogs, recent commits, the list of example films and part of its skill file. Nothing was cloned, installed or executed.
 
+Humanoit, also suggested by the maintainer that day, was reviewed from its README, file tree, license and asset notices, agent rules, setup and MCP guides, recent commits and part of its MCP skill file. Nothing was cloned, installed or built; its hosted editor was opened once in a browser, as described below.
+
 ### Demos opened in a browser
 
-Of the 119 published entries, 93 record a demo address. They were sorted by reading link labels and descriptions: 44 lead to something to play or operate in the page, 7 to a video, 8 to a download and 34 to another web page, such as a gallery, a report or a project site. With the maintainer's permission, the 44 were each opened once, without signing in or playing through: 41 on 2026-12-27 and, on 2026-12-28, those of Bike Lisbon, The Antikythera mechanism and Ye Olde Transformer. The browser was a desktop Chromium running on integrated graphics; its version was not recorded. Of the 44, 42 loaded. Two could not be confirmed: the page of Atlantis opened, but its city lost the graphics device twice on integrated graphics; and LAAS (ExpoRush) showed its menu behind an error caused by the test browser, which blocks service workers.
+Of the 120 published entries, 94 record a demo address. They were sorted by reading link labels and descriptions: 45 lead to something to play or operate in the page, 7 to a video, 8 to a download and 34 to another web page, such as a gallery, a report or a project site. With the maintainer's permission, the 45 were each opened once, without signing in or playing through: 41 on 2026-12-27 and, on 2026-12-28, those of Bike Lisbon, The Antikythera mechanism, Ye Olde Transformer and Humanoit, where a new project was also created to see the character load. The browser was a desktop Chromium running on integrated graphics; its version was not recorded. Of the 45, 43 loaded. Two could not be confirmed: the page of Atlantis opened, but its city lost the graphics device twice on integrated graphics; and LAAS (ExpoRush) showed its menu behind an error caused by the test browser, which blocks service workers.
 
-The 44: ANA; Atlantis; Babbage's Difference Engine No. 2; Backroad Rally; Barro; Battle Drones; Bike Lisbon; By Taking Away; cadbench; CADAM; Calibre 5.6; CityMaker; Driftwing; Echo Beam; Hide and Seek; Imago; INSTAR; Instruments; Interleaved Interfaces; Kinoform; LAAS (ExpoRush); Lamplit; LangCore Live2D Studio; Last Light Arcade; Murmuration Simulator; Normal Service; Nothing but NAND; OpenEngineering; OpenShanshui; Quake-SRP; rreusser.github.io notebooks; Sedon; Somnium; Stand Further Back; SUPRA; The Antikythera mechanism; The County; The Rain Knows; TreeGen Studio; Web Ocean; World Orogen; Ye Olde Transformer; YouTube to Guitar Tabs; 天宫 · The Celestial Palace.
+The 45: ANA; Atlantis; Babbage's Difference Engine No. 2; Backroad Rally; Barro; Battle Drones; Bike Lisbon; By Taking Away; cadbench; CADAM; Calibre 5.6; CityMaker; Driftwing; Echo Beam; Hide and Seek; Humanoit; Imago; INSTAR; Instruments; Interleaved Interfaces; Kinoform; LAAS (ExpoRush); Lamplit; LangCore Live2D Studio; Last Light Arcade; Murmuration Simulator; Normal Service; Nothing but NAND; OpenEngineering; OpenShanshui; Quake-SRP; rreusser.github.io notebooks; Sedon; Somnium; Stand Further Back; SUPRA; The Antikythera mechanism; The County; The Rain Knows; TreeGen Studio; Web Ocean; World Orogen; Ye Olde Transformer; YouTube to Guitar Tabs; 天宫 · The Celestial Palace.
 
 The 34 other web pages were not opened in this test, and some may also be interactive, such as those of ForgeAX Engine, AHA-3D, Codex and Blender, Scene2Sim and CADTestBench. That of Vibecode Benchmarks publishes playable browser games, as its entry says.
 
@@ -110,11 +112,11 @@ After the update of 2026-12-26, with 11 additions: 375 records, of which 10 feat
 
 After the addition of 2026-12-27: 376 records, of which 10 featured, 101 accepted, 134 held and 131 rejected.
 
-After the additions of 2026-12-28, with 4 projects and 4 featured ones: **384 records: 14 featured, 105 accepted, 134 held, 131 rejected.**
+After the additions of 2026-12-28, with 5 projects and 4 featured ones: **385 records: 14 featured, 106 accepted, 134 held, 131 rejected.**
 
 ### Published
 
-119 resources: 14 featured and 105 in nine categories.
+120 resources: 14 featured and 106 in nine categories.
 
 | Section | Entries |
 |---|---:|
@@ -122,16 +124,16 @@ After the additions of 2026-12-28, with 4 projects and 4 featured ones: **384 re
 | Games & interactive worlds | 13 |
 | Rendering, shaders & GPU engineering | 12 |
 | Procedural generation & simulations | 10 |
-| Blender, 3D modeling & reconstruction | 10 |
+| Blender, 3D modeling & reconstruction | 11 |
 | Code-driven film, animation & audio | 15 |
 | Creative applications & experimental interfaces | 8 |
 | Agent skills, tools & workflows | 19 |
 | Benchmarks & reproducible experiments | 14 |
 | Selected learning resources | 4 |
 
-- Relationship to AI: 55 built with agents, 43 agent tooling, 14 benchmarks, 6 with partially documented AI involvement, 1 general tool.
-- First discovery route: 25 from the secondary catalogs, 23 from the seed list, 23 from the discovery passes and 3 from the primary dataset of the first round; 20 from GitHub search, 5 from catalogs and 4 from web search or links in other candidates in the second; 11 from GitHub search in the update; and 5 suggested by the maintainer.
-- All 119 were inspected at the source (VERIFIED SOURCE). None has been reproduced.
+- Relationship to AI: 55 built with agents, 44 agent tooling, 14 benchmarks, 6 with partially documented AI involvement, 1 general tool.
+- First discovery route: 25 from the secondary catalogs, 23 from the seed list, 23 from the discovery passes and 3 from the primary dataset of the first round; 20 from GitHub search, 5 from catalogs and 4 from web search or links in other candidates in the second; 11 from GitHub search in the update; and 6 suggested by the maintainer.
+- All 120 were inspected at the source (VERIFIED SOURCE). None has been reproduced.
 - Featured entries need a declared license; for that reason Vibecode Benchmarks, whose results are unlicensed gists, is listed under benchmarks.
 - Of the 46 seed repositories: 4 featured, 18 accepted, 15 held, 9 rejected. The 3 seed gists were merged into the Vibecode Benchmarks entry.
 
@@ -151,11 +153,11 @@ First round:
 
 ## Rights and licensing
 
-Published entries by license, as detected by GitHub: MIT 75, Apache-2.0 16, AGPL-3.0 5, GPL-3.0 5, Unlicense 2, GPL-2.0 1, CC-BY-SA-4.0 1, not classifiable by GitHub (NOASSERTION) 3, none declared 11. The Codrops tutorial is counted by the license of its code repository.
+Published entries by license, as detected by GitHub: MIT 76, Apache-2.0 16, AGPL-3.0 5, GPL-3.0 5, Unlicense 2, GPL-2.0 1, CC-BY-SA-4.0 1, not classifiable by GitHub (NOASSERTION) 3, none declared 11. The Codrops tutorial is counted by the license of its code repository.
 
 - The three NOASSERTION entries carry standard licenses that GitHub cannot classify, and the README spells them out: vork is `MIT OR Apache-2.0`, How GPS Works is MIT with a CC BY 4.0 prompt and page text, and SuperForge GT is Zlib with CC0-1.0 documentation.
 - The 11 entries without a declared license are marked *No license* in the README (the Unreal MCP documentation and the Game Studio plugin carry more precise labels). They are publicly viewable, not open source.
-- Split or inconsistent licensing noted in the ledger: World of Oldcraft (MIT code, CC BY 4.0 art); Bike Lisbon (MIT code, ODbL-1.0 map tables, CC BY 4.0 heights); The Antikythera mechanism (MIT code, CC BY 4.0 film, CAD files, pictures and text); LangCore Live2D Studio (AGPL-3.0 code, CC BY-NC-ND character art); Scene2Sim (README badge says Apache-2.0, while its license file and provenance notes say MIT); the Game Studio plugin (MIT declared in its manifest, no repository license detected); SUPRA (MIT code, generated assets under the terms of the models that made them); By Taking Away (Apache-2.0 code, tools and shapes, with the essay text and title picture all rights reserved); 天宫 (Apache-2.0, with CC BY 4.0 samples in its score); the Codrops chess tutorial (MIT code, article without an open license); Lamplit (GPL-3.0 chip and finished scenes, MIT scene maker and kit); Babbage's Difference Engine No. 2 (MIT code, CC BY-NC-SA 4.0 models, traced shapes and notes); Imago (MIT code, CC BY-NC 4.0 assets); ForgeAX Engine (Apache-2.0 code, with sample assets under other terms: cloud textures that its notice keeps under the Unreal Engine EULA, a character model marked for personal use only, and water images whose redistribution permission its attribution file calls unverified; the npm package 0.7.2 lists none of them); Compute Belief (MIT code, CC BY 4.0 data and text); Nobody designed this animal (MIT code and genomes; film, images and sound outside the license); FPS-AnimBench (MIT code, CC BY 4.0 rig, scenes and animations since its version 0.2, CC0-1.0 before).
+- Split or inconsistent licensing noted in the ledger: World of Oldcraft (MIT code, CC BY 4.0 art); Bike Lisbon (MIT code, ODbL-1.0 map tables, CC BY 4.0 heights); The Antikythera mechanism (MIT code, CC BY 4.0 film, CAD files, pictures and text); LangCore Live2D Studio (AGPL-3.0 code, CC BY-NC-ND character art); Scene2Sim (README badge says Apache-2.0, while its license file and provenance notes say MIT); the Game Studio plugin (MIT declared in its manifest, no repository license detected); SUPRA (MIT code, generated assets under the terms of the models that made them); By Taking Away (Apache-2.0 code, tools and shapes, with the essay text and title picture all rights reserved); 天宫 (Apache-2.0, with CC BY 4.0 samples in its score); the Codrops chess tutorial (MIT code, article without an open license); Lamplit (GPL-3.0 chip and finished scenes, MIT scene maker and kit); Babbage's Difference Engine No. 2 (MIT code, CC BY-NC-SA 4.0 models, traced shapes and notes); Imago (MIT code, CC BY-NC 4.0 assets); ForgeAX Engine (Apache-2.0 code, with sample assets under other terms: cloud textures that its notice keeps under the Unreal Engine EULA, a character model marked for personal use only, and water images whose redistribution permission its attribution file calls unverified; the npm package 0.7.2 lists none of them); Humanoit (MIT code and three skin maps, with MetaHuman data under the publisher's terms and other models, data, artwork and media outside the license); Compute Belief (MIT code, CC BY 4.0 data and text); Nobody designed this animal (MIT code and genomes; film, images and sound outside the license); FPS-AnimBench (MIT code, CC BY 4.0 rig, scenes and animations since its version 0.2, CC0-1.0 before).
 - Copyleft entries (AGPL-3.0, GPL-3.0, GPL-2.0) carry obligations for anyone who reuses their code.
 - Fan works set in someone else's fictional world are listed only when they use their own code and assets or follow the rights holder's published fan-work guidelines, and they are labeled *Unofficial fan work*. Two published entries carry the label (Asia One, Gensokyo 3D); a fan game that reuses a franchise's characters without a stated permission is held for a rights review.
 - Nothing from third parties is redistributed here: no code, images or videos. The README only links; the ledger keeps short quotations as evidence. The only images in the repository are the owner's brand assets.
@@ -171,22 +173,22 @@ Published entries by license, as detected by GitHub: MIT 75, Apache-2.0 16, AGPL
 ## Images
 
 - Reviewed on 2026-12-21, on 2026-12-22 for the second round, on 2026-12-26 for the update and on 2026-12-27 and 2026-12-28 for the later additions. For each published project with a declared license, candidate images were taken from what its author published: images in the project README, the repository's custom social preview, or the `og:image` of its project page. One image per project was chosen by eye; the 11 published projects without a declared license get none.
-- 85 of the 119 entries show an image (12 of the 14 featured projects). The other 34: 11 have no declared license, 12 publish no suitable image, 2 offer only files over about 8 MB, 5 offer only images whose file path names an AI model or vendor, 1 offers only an image that displays a model name, 1 leaves its images outside its license, and 2 sit in a section with fewer than three images, where no gallery is shown.
+- 85 of the 120 entries show an image (12 of the 14 featured projects). The other 35: 11 have no declared license, 12 publish no suitable image, 2 offer only files over about 8 MB, 5 offer only images whose file path names an AI model or vendor, 1 offers only an image that displays a model name, 2 leave their images outside their license, and 2 sit in a section with fewer than three images, where no gallery is shown.
 - Images are linked, never copied into this repository. Repository files are pinned to a commit; social previews, uploaded attachments and project-page images use the author's URL and can change. The ledger records each one in `image_url`.
 
 ## Attribution
 
-- In the README, 57 entries carry an attribution marked *per the author*, 13 cite only commit metadata or project documentation (*per the repository history* or *per the repository docs*), 5 record models per run, result or scene, and 1 notes an agent workflow without a named model. 43 entries carry no attribution note, mostly tools and benchmarks.
+- In the README, 57 entries carry an attribution marked *per the author*, 13 cite only commit metadata or project documentation (*per the repository history* or *per the repository docs*), 5 record models per run, result or scene, and 1 notes an agent workflow without a named model. 44 entries carry no attribution note, mostly tools and benchmarks.
 - In the ledger, 86 published records have an author-reported model attribution. The 11 not shown in the README name models that a tool uses at runtime or that a benchmark evaluates, which are not build claims.
 - Attributions found only in third-party catalogs are not repeated in the README; the ledger marks them UNVERIFIED.
 - When a project was published before the release of the model version it names, the entry follows the author's own statement and never the commit trailers, which can show another version. Where two statements disagree (天宫: README against commit trailers; Ye Olde Transformer: the author's article against early commit trailers; bide: README against the author's launch post), the ledger records the conflict. The entry follows the README, except for Ye Olde Transformer, whose README names no version: there it follows the article.
 
 ## Verification limitations
 
-- Static inspection, plus opening 44 interactive demos once in a browser. No project was built or run from its source, so no entry is REPRODUCED.
+- Static inspection, plus opening 45 interactive demos once in a browser. No project was built or run from its source, so no entry is REPRODUCED.
 - Model attributions are the authors' statements, or commit metadata, and were not independently confirmed.
 - Social-media posts were not fetched; claims that exist only there are treated as unverified.
-- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26, the 4 links of the entry added on 2026-12-27 and the 38 links of the 8 entries added on 2026-12-28. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
+- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26, the 4 links of the entry added on 2026-12-27 and the 42 links of the 9 entries added on 2026-12-28. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
 - Three canonical sources are web pages rather than repositories (Vibecode Benchmarks, Epic's Unreal MCP documentation, the Codrops chess tutorial) and can change without version history.
 - Some non-GitHub pages found during discovery (vendor documentation, papers) were read through search summaries; entries that rely on them cite only what could be confirmed.
 - `blender.org` refused automated access, so the official Blender Lab MCP server is held rather than listed.

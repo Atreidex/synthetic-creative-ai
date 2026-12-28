@@ -12,7 +12,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>119 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 44 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 42 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+<sub>120 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
 
 ## Editorial philosophy
 
@@ -372,6 +372,9 @@ Scripted modeling, CAD and reconstruction of real and imagined places and object
 
 - **[Codex and Blender](https://github.com/danielsobrado/Codex-and-Blender)** — Git-controlled Blender pipeline: YAML specs and bpy scripts build scenes headlessly, renders pass structural and image checks, and a bounded agent loop applies source corrections.<br>
   `Blender Python` `YAML` `Render checks` · MIT · [Demo](https://danielsobrado.github.io/Codex-and-Blender/) · [Review prompt](https://github.com/danielsobrado/Codex-and-Blender/blob/main/prompts/visual_review.md) · [Agent rules](https://github.com/danielsobrado/Codex-and-Blender/blob/main/AGENTS.md) · Built with GPT-6 Astra in Codex, per the author
+
+- **[Humanoit](https://github.com/azakhary/humanoit)** — Browser editor for 3D characters that joins body and face sculpting, strand hair, sewn-pattern clothing and animation; agents can build in the open project over MCP, with user-granted permissions and approval steps.<br>
+  `Three.js` `Character modeling` `MCP` · MIT (code), assets under mixed terms · [Editor](https://humanoit.dev/) · [Skills](https://github.com/azakhary/humanoit/tree/HEAD/skills) · [Asset licenses](https://github.com/azakhary/humanoit/blob/HEAD/LICENSES.md)
 
 - **[OpenShanshui](https://github.com/flowith-ai/OpenShanshui)** — Blender Python and Cycles kit that stages 570 AI-painted ink-landscape peaks along a 10 km camera flight, with scripted materials, compositing, per-frame layout data and a three.js port.<br>
   `Blender Python` `Cycles` `three.js` · MIT · [Web version](https://flowith-ai.github.io/OpenShanshui/examples/web/) · [Original post](https://flowith.io/community/ink-then-mountains-570-painted-peaks-coded-in-bl) · Code by a coding agent and paintings by Nano Banana 3, per the author
