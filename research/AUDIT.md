@@ -23,7 +23,7 @@ The second round ran on 2026-12-22 and looked for work published since the first
 1. **Discovery.** GitHub repository search (2,667 unique repositories that name the models released that day), commit search (743 repositories; a sample of 28 creative terms, not a census), 21 catalogs dedicated to that release and 33 earlier ones. 5,476 unique repositories were resolved through the GitHub API; 126 references did not resolve.
 2. **Triage.** 661 candidates were neither in the ledger nor catalogs, and 600 passed a threshold of substance signals. Popularity metrics were not collected. Two recall checks added 29 and 66 repositories that the filter, built around English keywords, had dropped.
 3. **Static review.** 799 unique projects were reviewed from their README, file tree and, for the serious ones, source and documentation. Nothing was cloned, installed or executed.
-4. **Editorial cut.** Reviewers proposed 130 additions; the 25 published on 2026-12-22 are recorded in the ledger. The other records of this round (held, rejected and pending) have not been merged into it yet.
+4. **Editorial cut.** Reviewers proposed 130 additions; the 25 published on 2026-12-22 are recorded in the ledger. Four more were published on 2026-12-28, as described below. The other records of this round (held, rejected and pending) have not been merged into it yet.
 5. **Verification.** License files, canonical names, links, figures quoted in the descriptions and wording overlap with the original texts were checked by script against the sources.
 
 ### Update of 2026-12-26
@@ -45,6 +45,12 @@ One project, Agent Sprite Forge, was suggested by the maintainer and reviewed on
 Three projects from a list of eight supplied by the maintainer: Ludra, Bang Motion and ForgeAX Engine. Two of the eight were already listed (vork and HyperFrames), and the other three were not added: Remotion and Motion Canvas are general-purpose libraries, and OpenMotion was read only in part. The three were reviewed from their README, file tree, license, skill files, commit history and selected source files or asset notices. Nothing was cloned, installed or executed.
 
 The same day, four projects chosen as featured in the second round were published: Bike Lisbon, The Antikythera mechanism, Cab 9 Chase and Ye Olde Transformer. They had been read on 2026-12-22, when three of them were a day old or less, and were kept back to see whether they lasted. Before publishing, their existence, license, links and the figures in each description were checked again.
+
+### Demos opened in a browser
+
+With the maintainer's permission, the interactive demos that run in a web page were each opened once in a desktop Chromium browser, without signing in or playing through: 41 on 2026-12-27 and, on 2026-12-28, those of Bike Lisbon, The Antikythera mechanism and Ye Olde Transformer. Of the 44, 42 loaded. Two could not be confirmed: the page of Atlantis opened, but its city lost the graphics device twice on integrated graphics; and LAAS (ExpoRush) showed its menu behind an error caused by the test browser, which blocks service workers.
+
+This says that a demo starts, not that its author's claims hold. Nothing was installed or built, and no entry is marked REPRODUCED.
 
 ## Evidence levels
 
@@ -153,7 +159,7 @@ Published entries by license, as detected by GitHub: MIT 74, Apache-2.0 16, AGPL
 `LICENSE` contains CC0 1.0 Universal, and the README's License section scopes it to the original material: the curated index, the descriptions and the research records.
 
 - **Why CC0:** the content is facts plus short original descriptions; CC0 removes every barrier to reusing the list or the ledger (for example in other datasets or tools), and it matches the primary dataset, which is also CC0.
-- **What it does not cover:** the brand assets in `assets/branding/` (all rights reserved by the project owner, stated in the README and in `assets/branding/README.md`), the third-party quotations kept as evidence in the ledger, the project images linked from the README, and the linked projects. CC0 states that it does not affect trademark or patent rights (section 4(a)).
+- **What it does not cover:** the brand assets in `assets/branding/` (all rights reserved by the project owner, stated in the README and in `assets/branding/README.md`), the design, code and 3D pieces of the website at syntheticcreative.dev (all rights reserved; the descriptions and data it shows are covered), the third-party quotations kept as evidence in the ledger, the project images linked from the README, and the linked projects. CC0 states that it does not affect trademark or patent rights (section 4(a)).
 - **Implications:** anyone may copy, adapt and redistribute the original material, commercially and without attribution; the dedication cannot be withdrawn once published. If attribution should be required, CC-BY-4.0 is the alternative.
 
 ## Images
@@ -167,14 +173,14 @@ Published entries by license, as detected by GitHub: MIT 74, Apache-2.0 16, AGPL
 - In the README, 57 entries carry an attribution marked *per the author*, 13 cite only commit metadata or project documentation (*per the repository history* or *per the repository docs*), 5 record models per run, result or scene, and 1 notes an agent workflow without a named model. 42 entries carry no attribution note, mostly tools and benchmarks.
 - In the ledger, 86 published records have an author-reported model attribution. The 11 not shown in the README name models that a tool uses at runtime or that a benchmark evaluates, which are not build claims.
 - Attributions found only in third-party catalogs are not repeated in the README; the ledger marks them UNVERIFIED.
-- When a project was published before the release of the model version it names, the entry follows the author's own statement and never the commit trailers, which can show another version. Where two statements disagree (天宫: README against commit trailers; Ye Olde Transformer: the author's article against early commit trailers; bide: README against the author's launch post), the entry follows the README and the ledger records the conflict.
+- When a project was published before the release of the model version it names, the entry follows the author's own statement and never the commit trailers, which can show another version. Where two statements disagree (天宫: README against commit trailers; Ye Olde Transformer: the author's article against early commit trailers; bide: README against the author's launch post), the ledger records the conflict. The entry follows the README, except for Ye Olde Transformer, whose README names no version: there it follows the article.
 
 ## Verification limitations
 
-- Static inspection only. No project was built or run, so no entry is REPRODUCED.
+- Static inspection, plus opening the interactive demos once in a browser. No project was built or run from its source, so no entry is REPRODUCED.
 - Model attributions are the authors' statements, or commit metadata, and were not independently confirmed.
 - Social-media posts were not fetched; claims that exist only there are treated as unverified.
-- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26 the 4 links of the entry added on 2026-12-27 and the 34 links of the 7 entries added on 2026-12-28. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
+- Link checks cover HTTP status, not content: all 269 unique README links were checked on 2026-12-17 and every GitHub repository resolved. All 93 links of the entries added in the second round returned HTTP 200 on 2026-12-22, and so did the 52 links of the 11 entries added on 2026-12-26, the 4 links of the entry added on 2026-12-27 and the 34 links of the 7 entries added on 2026-12-28. In the first round, three URLs refused the automated check (`adam.new/cadam` 403, `ocean-noniv.vercel.app` 429, `doi.org/10.1145/3757376.3771417` 403); the first two then loaded normally in a browser, and the DOI resolves to the ACM Digital Library, which shows a bot check to automated clients.
 - Three canonical sources are web pages rather than repositories (Vibecode Benchmarks, Epic's Unreal MCP documentation, the Codrops chess tutorial) and can change without version history.
 - Some non-GitHub pages found during discovery (vendor documentation, papers) were read through search summaries; entries that rely on them cite only what could be confirmed.
 - `blender.org` refused automated access, so the official Blender Lab MCP server is held rather than listed.
@@ -191,4 +197,4 @@ Published entries by license, as detected by GitHub: MIT 74, Apache-2.0 16, AGPL
 4. Epic's account of shipping Unreal Engine 5.9 for the web with an agent swarm could not be read in full; held.
 5. The ACM DOI link resolves, but the publisher blocks automated clients; confirm the landing page by hand.
 6. Still open from the first round: the 76 editorially held candidates, the 342 unreviewed candidates and the indexes listed in [`SOURCES.md`](SOURCES.md), which the second round read only to find new repositories.
-7. The held, rejected and pending records of the second round and of the update of 2026-12-26 are not in the ledger yet.
+7. The records still held, rejected or pending from the second round and from the update of 2026-12-26 are not in the ledger yet.

@@ -119,7 +119,7 @@ A small online RPG in Unreal Engine 5.9, with 37 quests, six races, a dedicated 
 <a href="https://github.com/drcollect/bike-lisbon"><img src="https://raw.githubusercontent.com/drcollect/bike-lisbon/fb90549aa2f5b703eea88e360f9db6485a3380e3/docs/centre.jpg" width="100%" alt="Image from Bike Lisbon" /></a><br>
 <b><a href="https://github.com/drcollect/bike-lisbon">Bike Lisbon</a></b><br>
 Browser cycling through two districts of Lisbon rebuilt from OpenStreetMap, Overture Maps and a national laser height survey, with custom bike physics, traffic lights, weather and a race against a simulated tram. The four prompts, data pipeline, robot-rider tests and a table of costly mistakes are published, so the method can be repeated for another city.<br>
-<sub><code>three.js</code> <code>Geodata pipeline</code> <code>Robot playtests</code> · MIT (code), ODbL-1.0 (map data) · <a href="https://drcollect.github.io/bike-lisbon/">Play</a> · <a href="https://github.com/drcollect/bike-lisbon/blob/HEAD/RECIPE.md">Prompts and recipe</a> · Built with Claude Opus 5.6 in Claude Code, per the author</sub>
+<sub><code>three.js</code> <code>Geodata pipeline</code> <code>Robot playtests</code> · MIT (code), ODbL-1.0 (map data), CC BY 4.0 (heights) · <a href="https://drcollect.github.io/bike-lisbon/">Play</a> · <a href="https://github.com/drcollect/bike-lisbon/blob/HEAD/RECIPE.md">Prompts and recipe</a> · Built with Claude Opus 5.6 in Claude Code, per the author</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/nuttallp/antikythera"><img src="https://raw.githubusercontent.com/nuttallp/antikythera/71660e50175ddad2dc16cf8c3cefe86d98734a65/docs/img/film_still.jpg" width="100%" alt="Image from The Antikythera mechanism, working" /></a><br>
