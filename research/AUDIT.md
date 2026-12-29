@@ -62,6 +62,10 @@ The 35 other web pages were not opened in this test, and some may also be intera
 
 This says that a demo starts, not that its author's claims hold. Nothing was installed or built, and no entry is marked REPRODUCED.
 
+### Correction of 2026-12-29
+
+Sculta moved from GPL-3.0-or-later to MIT on 2026-12-28, with version 0.6.0; releases published before that stay under the GPL. Its description, links and image were checked again and did not need changes.
+
 ## Evidence levels
 
 | Level | Use in this repository |
@@ -155,7 +159,7 @@ First round:
 
 ## Rights and licensing
 
-Published entries by license, as detected by GitHub: MIT 76, Apache-2.0 17, AGPL-3.0 5, GPL-3.0 5, Unlicense 2, GPL-2.0 1, CC-BY-SA-4.0 1, not classifiable by GitHub (NOASSERTION) 3, none declared 11. The Codrops tutorial is counted by the license of its code repository.
+Published entries by license, as detected by GitHub: MIT 77, Apache-2.0 17, AGPL-3.0 5, GPL-3.0 4, Unlicense 2, GPL-2.0 1, CC-BY-SA-4.0 1, not classifiable by GitHub (NOASSERTION) 3, none declared 11. The Codrops tutorial is counted by the license of its code repository.
 
 - The three NOASSERTION entries carry standard licenses that GitHub cannot classify, and the README spells them out: vork is `MIT OR Apache-2.0`, How GPS Works is MIT with a CC BY 4.0 prompt and page text, and SuperForge GT is Zlib with CC0-1.0 documentation.
 - The 11 entries without a declared license are marked *No license* in the README (the Unreal MCP documentation and the Game Studio plugin carry more precise labels). They are publicly viewable, not open source.

@@ -36,7 +36,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>121 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+<sub>121 projects, each checked against its original source between 2026-12-17 and 2026-12-29. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
 
 ## Contents
 
@@ -655,7 +655,7 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
   `WebGL2` `Pixel art` `Agent Skills` · MIT · [Skill](https://github.com/xikhar/pixelcore/blob/HEAD/skills/pixelcore/SKILL.md) · [Gallery notes](https://github.com/xikhar/pixelcore/blob/HEAD/skills/pixelcore/references/gallery.md)
 
 - **[Sculta](https://github.com/wrong-nebula/sculta)** — Headless polyhedral modeling engine in Rust and WebAssembly: agents write a compact pipe language with semantic edge selectors, inline geometric asserts and transactional rollback, through a CLI, four MCP tools or a skill.<br>
-  `Rust` `CSG` `MCP` · GPL-3.0 · [Skill](https://github.com/wrong-nebula/sculta/blob/HEAD/skills/sculta/SKILL.md) · [Benchmark method](https://github.com/wrong-nebula/sculta/blob/HEAD/bench/README.md)
+  `Rust` `CSG` `MCP` · MIT · [Skill](https://github.com/wrong-nebula/sculta/blob/HEAD/skills/sculta/SKILL.md) · [Benchmark method](https://github.com/wrong-nebula/sculta/blob/HEAD/bench/README.md)
 
 - **[TouchDesigner MCP](https://github.com/8beeeaaat/touchdesigner-mcp)** — Connects agents to TouchDesigner through its WebServer DAT for node creation, parameter edits, error checks and TOP image capture, with workflow skills served over MCP.<br>
   `TouchDesigner` `MCP` `Real-time visuals` · MIT · [Demo video](https://youtu.be/V2znaqGU7f4) · [Skills](https://github.com/8beeeaaat/touchdesigner-mcp/tree/main/plugins/touchdesigner/skills)
