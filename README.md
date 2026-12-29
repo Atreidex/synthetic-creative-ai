@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://syntheticcreative.dev/en/"><img src="assets/readme/badge-website.png" height="32" alt="Explore syntheticcreative.dev" /></a>
-  <a href="#contents"><img src="assets/readme/badge-projects.png" height="32" alt="120 projects" /></a>
+  <a href="#contents"><img src="assets/readme/badge-projects.png" height="32" alt="121 projects" /></a>
   <a href="research/AUDIT.md#demos-opened-in-a-browser"><img src="assets/readme/badge-demos.png" height="32" alt="Demos that loaded in a browser: 43 of 45" /></a>
   <a href="https://syntheticcreative.dev/"><img src="assets/readme/badge-spanish.png" height="32" alt="En español: ver la web" /></a>
   <a href="LICENSE"><img src="assets/readme/badge-license.png" height="32" alt="License: CC0 1.0" /></a>
@@ -36,7 +36,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>120 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+<sub>121 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
 
 ## Contents
 
@@ -608,6 +608,9 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 
 - **[Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills for 2D game art: image models paint characters, moves and maps, then Python tools fix pixel grid, palette and timing before export to Aseprite, Godot, Tiled or LDtk.<br>
   `Agent Skills` `Sprites` `Python` · MIT · [Prompts](https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/docs/prompts.md) · [Known limitations](https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/docs/known-limitations.md) · Commits co-authored by Claude Opus 5.5, per the repository history
+
+- **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — 82 agent skills for game development across twelve engines: a router detects the project's engine and version, a loop builds and playtests whole games, and skill-selection tests are published with their results.<br>
+  `Agent Skills` `Game engines` `Playtesting` · Apache-2.0 · [Catalog](https://gamedev-skills.github.io/awesome-gamedev-agent-skills/) · [Router](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/HEAD/router/SKILL.md) · [Game Loop](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/HEAD/skills/workflows/game-loop/SKILL.md) · [Routing tests](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/HEAD/evals/GAME-LOOP.md)
 
 - **[Blender Agent Skills](https://github.com/EL4CTEO/blender-skills)** — 28 agent skills and 45 headless Blender Python tools for modeling, materials, rigging, animation, rendering and export, each returning JSON checks, with a published with-and-without comparison.<br>
   `Blender Python` `Agent Skills` `Verification` · MIT · [Comparison](https://el4cteo.github.io/blender-skills/comparison/) · [Comparison protocol](https://github.com/EL4CTEO/blender-skills/blob/main/docs/comparison/protocol/README.md)
