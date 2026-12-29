@@ -2,17 +2,82 @@
   <img src="assets/branding/banner.png" width="100%" alt="Synthetic Creative AI — Where artificial intelligence meets creative engineering." />
 </p>
 
+<p align="center">
+  <a href="https://syntheticcreative.dev/en/"><img src="assets/readme/badge-website.png" height="32" alt="Explore syntheticcreative.dev" /></a>
+  <a href="#contents"><img src="assets/readme/badge-projects.png" height="32" alt="120 projects" /></a>
+  <a href="research/AUDIT.md#demos-opened-in-a-browser"><img src="assets/readme/badge-demos.png" height="32" alt="Demos that loaded in a browser: 43 of 45" /></a>
+  <a href="https://syntheticcreative.dev/"><img src="assets/readme/badge-spanish.png" height="32" alt="En español: ver la web" /></a>
+  <a href="LICENSE"><img src="assets/readme/badge-license.png" height="32" alt="License: CC0 1.0" /></a>
+  <a href="CONTRIBUTING.md"><img src="assets/readme/badge-contribute.png" height="32" alt="Missing one? Suggest it" /></a>
+</p>
+
 # Synthetic Creative AI
 
 A curated index of projects where AI agents meet creative engineering: renderers, games, simulations, 3D pipelines, code-driven film and the tools behind them.
 
 **[Explore it at syntheticcreative.dev](https://syntheticcreative.dev/en/)**: the same index as an interactive site, in English and Spanish, with filters by type, technology and what opens in the browser.
 
+<p align="center">
+  <a href="https://syntheticcreative.dev/en/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/site-cut-still.webp" />
+    <img src="assets/readme/site-cut.webp" width="100%" alt="The website: a green slash cuts a 3D knot made of nine materials and opens the first section, Games &amp; worlds." />
+  </picture></a>
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://syntheticcreative.dev/en/"><img src="assets/readme/site-filter.webp" width="100%" alt="Menu of the website with the number of projects for each technology" /></a><br><b>Ask in one sentence</b><br><sub>Choose a kind of project, a technology and a condition.</sub></td>
+<td width="33%" valign="top"><a href="https://syntheticcreative.dev/en/p/humanoit/"><img src="assets/readme/site-project.webp" width="100%" alt="Page of a project on the website, with its description and its links" /></a><br><b>A page for each project</b><br><sub>What it is, its license, its links and what opens in the browser.</sub></td>
+<td width="33%" valign="top"><a href="https://syntheticcreative.dev/"><img src="assets/readme/site-phone.webp" width="100%" alt="The website on a phone, before, during and after the cut" /></a><br><b>On a phone, and in Spanish</b><br><sub>The same index in two languages.</sub></td>
+</tr>
+</table>
+
 Every entry links to its original source and says, in our own words, what was built and how it works. Model attributions are reported as the authors state them, and licenses as they are published. The goal is not the largest collection on GitHub but one where each link teaches something you can study, reproduce or extend.
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
 <sub>120 projects, each checked against its original source between 2026-12-17 and 2026-12-28. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+
+## Contents
+
+<table>
+<tr>
+<td colspan="3"><a href="#01--featured-projects"><img src="assets/readme/section-featured.webp" width="100%" alt="01 — Featured projects" /></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="#02--games--interactive-worlds"><img src="assets/readme/section-games.webp" width="100%" alt="02 — Games &amp; interactive worlds" /></a></td>
+<td width="33%"><a href="#03--rendering-shaders--gpu-engineering"><img src="assets/readme/section-rendering.webp" width="100%" alt="03 — Rendering, shaders &amp; GPU engineering" /></a></td>
+<td width="33%"><a href="#04--procedural-generation--simulations"><img src="assets/readme/section-simulation.webp" width="100%" alt="04 — Procedural generation &amp; simulations" /></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="#05--blender-3d-modeling--reconstruction"><img src="assets/readme/section-blender-3d.webp" width="100%" alt="05 — Blender, 3D modeling &amp; reconstruction" /></a></td>
+<td width="33%"><a href="#06--code-driven-film-animation--audio"><img src="assets/readme/section-film-audio.webp" width="100%" alt="06 — Code-driven film, animation &amp; audio" /></a></td>
+<td width="33%"><a href="#07--creative-applications--experimental-interfaces"><img src="assets/readme/section-apps.webp" width="100%" alt="07 — Creative applications &amp; experimental interfaces" /></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="#08--agent-skills-tools--workflows"><img src="assets/readme/section-agent-tools.webp" width="100%" alt="08 — Agent skills, tools &amp; workflows" /></a></td>
+<td width="33%"><a href="#09--benchmarks--reproducible-experiments"><img src="assets/readme/section-benchmarks.webp" width="100%" alt="09 — Benchmarks &amp; reproducible experiments" /></a></td>
+<td width="33%"><a href="#10--selected-learning-resources"><img src="assets/readme/section-learning.webp" width="100%" alt="10 — Selected learning resources" /></a></td>
+</tr>
+</table>
+
+<details>
+<summary>The same list as text</summary>
+
+- [01 — Featured projects](#01--featured-projects)
+- [02 — Games & interactive worlds](#02--games--interactive-worlds)
+- [03 — Rendering, shaders & GPU engineering](#03--rendering-shaders--gpu-engineering)
+- [04 — Procedural generation & simulations](#04--procedural-generation--simulations)
+- [05 — Blender, 3D modeling & reconstruction](#05--blender-3d-modeling--reconstruction)
+- [06 — Code-driven film, animation & audio](#06--code-driven-film-animation--audio)
+- [07 — Creative applications & experimental interfaces](#07--creative-applications--experimental-interfaces)
+- [08 — Agent skills, tools & workflows](#08--agent-skills-tools--workflows)
+- [09 — Benchmarks & reproducible experiments](#09--benchmarks--reproducible-experiments)
+- [10 — Selected learning resources](#10--selected-learning-resources)
+
+</details>
+
+[Editorial philosophy](#editorial-philosophy) · [How to read an entry](#how-to-read-an-entry) · [Inclusion criteria](#inclusion-criteria) · [Contributing](#contributing) · [Acknowledgments & sources](#acknowledgments--sources) · [License](#license)
 
 ## Editorial philosophy
 
@@ -35,21 +100,6 @@ The index is model-agnostic. Its first research round drew heavily on the commun
 - *Unofficial fan work* marks a project set in someone else's fictional world. Such projects are listed only when they use their own code and assets or follow the rights holder's published fan-work guidelines.
 - Each project appears once. Featured projects are not repeated in their category.
 - Images come from what each author published (their README, social preview or project page) and are linked from the author's own repository or site, pinned to a commit where possible. They are shown only for projects with a declared license; projects without a suitable image appear in the list alone.
-
-## Contents
-
-- [01 — Featured projects](#01--featured-projects)
-- [02 — Games & interactive worlds](#02--games--interactive-worlds)
-- [03 — Rendering, shaders & GPU engineering](#03--rendering-shaders--gpu-engineering)
-- [04 — Procedural generation & simulations](#04--procedural-generation--simulations)
-- [05 — Blender, 3D modeling & reconstruction](#05--blender-3d-modeling--reconstruction)
-- [06 — Code-driven film, animation & audio](#06--code-driven-film-animation--audio)
-- [07 — Creative applications & experimental interfaces](#07--creative-applications--experimental-interfaces)
-- [08 — Agent skills, tools & workflows](#08--agent-skills-tools--workflows)
-- [09 — Benchmarks & reproducible experiments](#09--benchmarks--reproducible-experiments)
-- [10 — Selected learning resources](#10--selected-learning-resources)
-
-[Inclusion criteria](#inclusion-criteria) · [Contributing](#contributing) · [Acknowledgments & sources](#acknowledgments--sources) · [License](#license)
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
@@ -159,6 +209,8 @@ An archive of single-brief agent runs (Blender films, a path tracer, a gate-leve
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 02 — Games & interactive worlds
 
 Playable games and explorable worlds with published source and a documented process.
@@ -221,6 +273,8 @@ Playable games and explorable worlds with published source and a documented proc
   `TypeScript` `Three.js` `Deterministic simulation` · MIT · [Play](https://themizeguy.github.io/fable-5.2-potatobench/) · [Design](https://github.com/TheMizeGuy/fable-5.2-potatobench/blob/main/docs/DESIGN.md) · Built with Claude Fable 5.2 in Claude Code, per the author
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 ## 03 — Rendering, shaders & GPU engineering
 
@@ -287,6 +341,8 @@ Renderers, engines and shader collections written with or for coding agents.
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 04 — Procedural generation & simulations
 
 Worlds, terrain, vegetation and physical systems generated from rules and mathematics.
@@ -341,6 +397,8 @@ Worlds, terrain, vegetation and physical systems generated from rules and mathem
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 05 — Blender, 3D modeling & reconstruction
 
 Scripted modeling, CAD and reconstruction of real and imagined places and objects.
@@ -392,6 +450,8 @@ Scripted modeling, CAD and reconstruction of real and imagined places and object
   `Blender` `Digital heritage` `Image models` · MIT · [Atlas](https://ivan666jjj.github.io/yuanmingyuan-restoration/) · [Scene data and prompts](https://github.com/Ivan666jjj/yuanmingyuan-restoration/blob/HEAD/src/data/scenes.json) · Image models recorded per scene
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 ## 06 — Code-driven film, animation & audio
 
@@ -466,6 +526,8 @@ Films, animation and sound produced from code, and the tools that render them.
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 07 — Creative applications & experimental interfaces
 
 Tools for making things, with AI agents or models inside the workflow.
@@ -511,6 +573,8 @@ Tools for making things, with AI agents or models inside the workflow.
   `Audio` `Python` `Agent Skills` · MIT · [App](https://youtubetoguitartabs.com/) · [Skill](https://github.com/Robinnnnn/yt-guitar-tabs/blob/HEAD/.agents/skills/yt-guitar-tabs/SKILL.md)
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
+
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 ## 08 — Agent skills, tools & workflows
 
@@ -598,6 +662,8 @@ Editor bridges, skills and toolkits that give agents real creative-engineering c
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 09 — Benchmarks & reproducible experiments
 
 Same prompts across models, published outputs and a stated method for judging them.
@@ -662,6 +728,8 @@ Same prompts across models, published outputs and a stated method for judging th
 
 <p align="center"><img src="assets/branding/section-divider.svg" width="100%" alt="" /></p>
 
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
+
 ## 10 — Selected learning resources
 
 References that teach these techniques beyond a single model release.
@@ -677,6 +745,8 @@ References that teach these techniques beyond a single model release.
 
 - **[gpt-6-astra-blender-pelican-bicycle](https://github.com/simonw/gpt-6-astra-blender-pelican-bicycle)** — A coding agent drives a local Blender install to render a pelican on a bicycle; the full session transcript, bpy scripts, renders and an agent-written skill are published.<br>
   `Blender Python` `Transcript` `Agent Skills` · *No license* · Archived · [Transcript](https://github.com/simonw/gpt-6-astra-blender-pelican-bicycle/blob/HEAD/codex-transcript.md) · [Write-up](https://til.simonwillison.net/llms/blender-coding-agents-macos) · Built with GPT-6 Astra in Codex, per the author
+
+<p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 ## Inclusion criteria
 
@@ -714,8 +784,8 @@ The curated index, the original descriptions and the research records in this re
 
 The dedication covers only original material in this repository. It does not cover:
 
-- the brand assets in [`assets/branding/`](assets/branding/), which remain all rights reserved by the project owner;
+- the brand assets in [`assets/branding/`](assets/branding/) and the badges, tiles and pictures of the website in [`assets/readme/`](assets/readme/), which remain all rights reserved by the project owner;
 - the website at [syntheticcreative.dev](https://syntheticcreative.dev/en/), whose design, code and 3D pieces remain all rights reserved. The descriptions and data it shows are covered by the dedication;
 - the short quotations from third-party sources kept as evidence in `research/candidates.jsonl`, which belong to their authors;
-- the project images shown in this README, which are linked from each project rather than stored here and belong to their authors;
+- the images of listed projects shown in this README, which are linked from each project rather than stored here and belong to their authors;
 - the linked projects, each governed by its own license. Entries marked *No license* are publicly viewable but not open source; reusing them requires the author's permission.
