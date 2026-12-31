@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://syntheticcreative.dev/en/"><img src="assets/readme/badge-website.png" height="32" alt="Explore syntheticcreative.dev" /></a>
   <a href="#contents"><img src="assets/readme/badge-projects.png" height="32" alt="171 projects" /></a>
-  <a href="research/AUDIT.md#demos-opened-in-a-browser"><img src="assets/readme/badge-demos.png" height="32" alt="Demos that loaded in a browser: 43 of 45" /></a>
+  <a href="research/AUDIT.md#demos-opened-in-a-browser"><img src="assets/readme/badge-demos.png" height="32" alt="Demos that loaded in a browser: 62 of 65" /></a>
   <a href="https://syntheticcreative.dev/"><img src="assets/readme/badge-spanish.png" height="32" alt="En español: ver la web" /></a>
   <a href="LICENSE"><img src="assets/readme/badge-license.png" height="32" alt="License: CC0 1.0" /></a>
   <a href="CONTRIBUTING.md"><img src="assets/readme/badge-contribute.png" height="32" alt="Missing one? Suggest it" /></a>
@@ -36,7 +36,7 @@ Every entry links to its original source and says, in our own words, what was bu
 
 The index is model-agnostic. Its first research round drew heavily on the community builds around GPT-6.3 Astra; it also covers work made with Claude, Gemini, open-weight models and multi-model setups, and it is meant to outlast any single release.
 
-<sub>171 projects, each checked against its original source between 2026-12-17 and 2026-12-30. The 45 demos we classed as interactive, from their links and descriptions, were opened once in a browser on 2026-12-27 and 2026-12-28, and 43 loaded; the other demo links were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
+<sub>171 projects, each checked against its original source between 2026-12-17 and 2026-12-30. The 65 demos we classed as interactive were opened once in a browser between 2026-12-27 and 2026-12-30, and 62 loaded; 50 links to videos, downloads and other pages were not part of that test. [The list is in the audit](research/AUDIT.md#demos-opened-in-a-browser). No author's claim has been reproduced.</sub>
 
 ## Contents
 
